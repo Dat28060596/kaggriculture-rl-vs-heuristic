@@ -67,6 +67,9 @@ python make_paper_tables.py       # regenerate paper/results_v4/*.tex
 standalone RL vs the heuristic, and the heuristic vs DSM (3rd place), each followed by its result.
 `demo/make_video.py` renders it from the recorded replays (Playwright + ffmpeg).
 
+**[Same game at normal speed (4:24, MP4)](demo/media/hybrid_vs_heuristic_1x.mp4)** is a screen recording of Kaggle's viewer
+playing at 1x. Record any replay this way with `python demo/record_playback.py <replay_name>`.
+
 `demo/record_replay.py` plays one game between any two agents (`team`, `hybrid_ql`, `hybrid_ddqn`,
 `sell_all`, `standalone_ddqn`, `dsm`, `farmcore`). It saves the game as a Kaggle-format replay inside Kaggle's own
 Kaggriculture visualizer, taken from `kaggle-environments` 1.32.7 (`envs/kaggriculture/visualizer/default/dist/index.html`).
