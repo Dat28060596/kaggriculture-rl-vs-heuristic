@@ -1,0 +1,77 @@
+{
+  "accessed": "2026-10-23",
+  "authors": "Farmcore team / B3tMy3x",
+  "repository": "https://github.com/B3tMy3x/farmcore-kaggriculture",
+  "commit": "bf58b153615ef6a9afb9def13c78474689478da0",
+  "source_blob_sha1": {
+    "README.md": "8813e0aa8ee11115a58ee7172ea1cbb0f58f8c87",
+    "pipeline/README.md": "dee60a4f6a3df30c599f9f6d4e983affb7e75711",
+    "pipeline/02_pretrain.sh": "f7ffeea5edabbb11420c8a57591a380f8bf2a49a",
+    "pipeline/03_finetune.sh": "aca5ff15d6bd6a8f7bb7969cdd4c9ece3344f87a",
+    "pipeline/04_soup_and_package.sh": "137ca458540b8043f147b49de31e3e059ad3ab35",
+    "experiments/net/model.py": "2b2a37d4e689b6b9659330ed2b6d82224711d8f5",
+    "experiments/net/bc_train.py": "88ee1f12bc7ed9836f71adf2b33f439ba673f20c",
+    "experiments/net/policy.py": "adb07fa4c913e30b590e537cc168fcd28dc9988b",
+    "experiments/net/play.py": "182d80885af24bcc0ba446f6b44839488471b3ee",
+    "LICENSE": "da6ab6cc8f333d7e89a99812866df8f24374d47c"
+  },
+  "license": "CC-BY-4.0; Rust engine subtree Apache-2.0",
+  "model_url": "https://www.kaggle.com/models/betmyex/farmcore-kaggriculture-agent",
+  "model_handle": "betmyex/farmcore-kaggriculture-agent/pyTorch/default/1",
+  "download_url": "https://www.kaggle.com/api/v1/models/betmyex/farmcore-kaggriculture-agent/PyTorch/default/1/download",
+  "package_sha256": {
+    "backbone.py": "69c54e3ae6d7f9d88abceab9c70aa9c2fba2df174d7e0f61115cded7cc450bda",
+    "bc_train.py": "dc1630e8dc931e8a29fa8f86ff3e9a89004960b1d1c6a8071988a77d33dc6e56",
+    "counts.py": "a591b679ad86ad0ac81c902a34b091fefa2edd0ab63819bab3e69b57c6a8e51d",
+    "effects.py": "9b81ad685327366dff3ef92231d3ea3e2ce1017dba6ee645e98005afc215d471",
+    "envcfg.py": "1f0fe0a5080959ce1dbced1f63aeb652ae8bade29b1a6df2571cd4df4cdbd686",
+    "extract_features.py": "f89ca31b05ed880d45434c7f233990dcdd688169dd38adedad3a391e3187cc4e",
+    "features.py": "6a9ed66e97e05fc451f116baca6d967eb393e176d4d9046241642d77edf07619",
+    "main.py": "b6aa210b80348079743def78485d37976bccb511dcfadf9273f008f185e9f9bc",
+    "masks.py": "342ba6977b6a04c0d36e0631c1f2f982e98fdb8a8b10ae3f7a092bff4db5a953",
+    "model.py": "5ab6aeb4e60e4efdd48817a847966c34507efbac0012fa6a4d81a982d8097c2c",
+    "play.py": "89c7f271b1d532c049c8ceec89d2be3cf9e74cb476bb0affe2fc4ac124c7b09b",
+    "policy.py": "028ff793b4a4ce3025b396beae319d58d683ea665b64903ad9c47e7f09f89155",
+    "utils.py": "f229c457c9ccbd9715c3557ff395e18b59fef2e5c829a9e13b6dfe2c4cc01f34",
+    "value_head.py": "4d24dacabe5e4e2890bec11af2bf0ed3d62264661fff1df6565ef7d45a3ca013",
+    "weights.pt": "3a444ab555c7c5e23a6aba9118f1396537f997fc774918845755f73dc113f57e"
+  },
+  "model_cfg": {
+    "d_model": 256,
+    "d_k": 128,
+    "n_layers": 9,
+    "n_heads": 8,
+    "ffn": 768,
+    "dropout": 0.0,
+    "enc_hidden": 256,
+    "head_hidden": 256,
+    "coord_layers": 6,
+    "opp_k": 4,
+    "value_layers": 6,
+    "styles": 0
+  },
+  "decode": {
+    "end_sell": true,
+    "night_room": true,
+    "night_room_mode": "value"
+  },
+  "checkpoint_state_elements": 21547862,
+  "engine_sha256": "bc8a54879ef02c7ea64b8b333d6a976f0ea65c4949149d01f463f23bccee653e",
+  "reference_engine_equal_after_newline_normalization": true,
+  "missing_repository_paths": [
+    "tools/submission/build.py",
+    "tools/submission/validate.py"
+  ],
+  "reproduction_status": "Published pretrained checkpoint available; original training corpus absent; no retraining performed",
+  "reported_training": {
+    "pretrain_games": 8583,
+    "teachers": 67,
+    "teams": 23,
+    "fine_tune_games": [
+      563,
+      766
+    ],
+    "source": "pipeline/README.md",
+    "independently_reproduced": false
+  }
+}

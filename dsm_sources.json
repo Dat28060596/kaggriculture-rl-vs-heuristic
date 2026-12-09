@@ -1,0 +1,36 @@
+{
+  "method": "team DSM third-place sub126",
+  "writeup": {
+    "id": 119524,
+    "title": "[3rd place] All Medalists Who BC'd on Our Records MUST Vote!",
+    "url": "https://www.kaggle.com/competitions/kaggriculture/writeups/kaggriculture-3rd-place-dsm-solution",
+    "authors": "denden12, shige, masspeaks"
+  },
+  "repository": {
+    "url": "https://github.com/seven320/kaggriculture-3rd-place-solution",
+    "commit": "91bacb766bfae700f4d9dd9de38eb98a75bb9777",
+    "license": "CC BY 4.0"
+  },
+  "dataset": {
+    "ref": "denden12/kaggriculture-dsm-3rd-place-weights",
+    "url": "https://www.kaggle.com/datasets/denden12/kaggriculture-dsm-3rd-place-weights",
+    "archive_sha256": "1e5c0228b849e188e0ee2960de7ef8b253979afb236bcd9d115f63dce7cb971c",
+    "gen70_policy_sha256": "76ec119f8513c8b728fbb0501b2839a0fe4556fdba96bbf6b8bd7e93b007f23c"
+  },
+  "variant": "sub126: gen70 plus final post-processing and melon replanting",
+  "package_sha256": {
+    "cfg.json": "a5051d80448ed77a636db9c0f973aa96742881bf9779a5c7698ffa4ff46bfeaa",
+    "collect_plan_d29.py": "32aade4520011e02d603a132d31769d58156700d75cccf2610d2232bdde1376f",
+    "LICENSE_kaggle_environments_Apache-2.0.txt": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6",
+    "main.py": "3098ad091ccadaaf961e1ddd5bb8c0f83da9c5fbcf33dc3e25c5da7c9233eccd",
+    "melon_replant.py": "e223098c75a58f0faf0e61b87cad56a70a1bfa261d3954fb96cda88c7e55c337",
+    "melon16.py": "1b8b99a92fbecb70aae442f5e552fa0f0ff7943e4cd6af004bfcfa43996e23e6",
+    "model_ptr_infer.py": "6b446dc2a61ecec3d2ba3ab24659facf19c7c9b7d21869a14c080b870dd7219c",
+    "model_tf.py": "9563dbe695ed4af53b0f45a53c61c7711cf83f30163d27f9032a70a8270759e1",
+    "obs_feat.py": "7777e4dc8400f927a53eb35a3fd1f21284ed9c8e223a60eb3a2e3215ba48175f",
+    "policy.pt": "76ec119f8513c8b728fbb0501b2839a0fe4556fdba96bbf6b8bd7e93b007f23c",
+    "postprocess_c1p_w9p.py": "170ec8c99a29283fd74bec66ec722443aaeb9db6fa3a6e40ca053776d8edfcea",
+    "postprocess_d23s_p1.py": "33ee0efc616d08c2f620b3f93c5694a0553140d6f113455c4717af2953ae1a91",
+    "stock_target.json": "362f6ea695639c8fb9876062501e5b97b83e43ed01c4d13b44a160c6d43ee62c"
+  }
+}

@@ -1,0 +1,26 @@
+\begin{table}[ht]
+\centering\footnotesize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrlll}
+\toprule
+Design & Policy & Wins vs heur. & \multicolumn{3}{c}{Change in final lead vs heuristic, coins [95\% CI]}\\
+\cmidrule(l){4-6}
+ & & (games) & vs heuristic & vs DSM & vs Farmcore\\
+\midrule
+ & Heuristic (team agent) & 1/16 & 0 (reference) & 0 (reference) & 0 (reference)\\
+Standalone & Executor, always HOLD (rule) & 0/16 & $-149{,}363$ $[-163{,}827, -131{,}324]$ & $-138{,}253$ $[-151{,}425, -125{,}081]$ & $-125{,}926$ $[-136{,}989, -115{,}822]$\\
+ & Executor, random goal (rule) & 0/16 & $-163{,}703$ $[-173{,}514, -151{,}981]$ & $-148{,}984$ $[-159{,}660, -135{,}299]$ & $-133{,}631$ $[-145{,}754, -118{,}482]$\\
+ & Q-learning & 0/48 & $-169{,}922$ $[-181{,}120, -158{,}473]$ & $-153{,}466$ $[-164{,}870, -142{,}274]$ & $-139{,}105$ $[-148{,}322, -128{,}703]$\\
+ & Double DQN, no market & 0/48 & $-151{,}967$ $[-165{,}110, -135{,}549]$ & $-139{,}312$ $[-149{,}692, -127{,}434]$ & $-125{,}270$ $[-135{,}806, -115{,}241]$\\
+ & Double DQN, market & 0/48 & $-149{,}814$ $[-161{,}108, -136{,}936]$ & $-144{,}054$ $[-155{,}579, -132{,}092]$ & $-123{,}885$ $[-135{,}382, -112{,}754]$\\
+\midrule
+Hybrid & Sell surplus (rule) & 13/16 & $+192$ $[+78, +337]$ & $-202$ $[-704, +112]$ & $+417$ $[-57, +1{,}120]$\\
+ & Sell all (rule) & 15/16 & $+332$ $[+166, +506]$ & $-678$ $[-2{,}755, +1{,}186]$ & $-4{,}395$ $[-10{,}074, +488]$\\
+ & Q-learning & 41/48 & $+231$ $[+85, +405]$ & $-47$ $[-877, +879]$ & $-2{,}087$ $[-4{,}513, -9]$\\
+ & Double DQN, no market & 35/48 & $+158$ $[+73, +255]$ & $+95$ $[-325, +545]$ & $+124$ $[-305, +682]$\\
+ & Double DQN, market & 33/48 & $+106$ $[+39, +172]$ & $-182$ $[-963, +496]$ & $-736$ $[-1{,}850, +372]$\\
+\bottomrule
+\end{tabular}}
+\caption{Main result on the 8 held-out test seeds, both seats. Learner rows pool 3 replicas (48 games per opponent); rule rows have 16 games. The change is the policy's final lead minus the heuristic's final lead in the same seed and seat. ``Always HOLD'' is the best of the five fixed goals, chosen on these test seeds, so it is an optimistic control.}
+\label{tab:ladder}
+\end{table}

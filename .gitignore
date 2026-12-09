@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pt
+vendor/
+team_repo/
+runs/stage_*/*.job
+*.log
+*.aux
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+paper/main.pdf

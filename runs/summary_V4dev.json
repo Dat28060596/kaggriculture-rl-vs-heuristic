@@ -1,0 +1,578 @@
+[
+ {
+  "policy": "baseline",
+  "opponent": "original",
+  "games": 8,
+  "wins": 0,
+  "ties": 8,
+  "losses": 0,
+  "win_rate": 0.0,
+  "mean_margin": 0.0,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": 0.0,
+  "ci95": [
+   0,
+   0
+  ]
+ },
+ {
+  "policy": "fixed_1",
+  "opponent": "original",
+  "games": 8,
+  "wins": 8,
+  "ties": 0,
+  "losses": 0,
+  "win_rate": 1.0,
+  "mean_margin": 404.5,
+  "points_minus_baseline": 0.5,
+  "margin_minus_baseline": 404.5,
+  "ci95": [
+   185.5,
+   716.5
+  ]
+ },
+ {
+  "policy": "fixed_2",
+  "opponent": "original",
+  "games": 8,
+  "wins": 8,
+  "ties": 0,
+  "losses": 0,
+  "win_rate": 1.0,
+  "mean_margin": 993.75,
+  "points_minus_baseline": 0.5,
+  "margin_minus_baseline": 993.75,
+  "ci95": [
+   458.25,
+   1740.5
+  ]
+ },
+ {
+  "policy": "ddqn_market_0",
+  "opponent": "original",
+  "games": 8,
+  "wins": 8,
+  "ties": 0,
+  "losses": 0,
+  "win_rate": 1.0,
+  "mean_margin": 638.5,
+  "points_minus_baseline": 0.5,
+  "margin_minus_baseline": 638.5,
+  "ci95": [
+   169.0,
+   1162.25
+  ]
+ },
+ {
+  "policy": "ddqn_market_1",
+  "opponent": "original",
+  "games": 8,
+  "wins": 8,
+  "ties": 0,
+  "losses": 0,
+  "win_rate": 1.0,
+  "mean_margin": 951.5,
+  "points_minus_baseline": 0.5,
+  "margin_minus_baseline": 951.5,
+  "ci95": [
+   339.0,
+   1706.0
+  ]
+ },
+ {
+  "policy": "ddqn_market_2",
+  "opponent": "original",
+  "games": 8,
+  "wins": 8,
+  "ties": 0,
+  "losses": 0,
+  "win_rate": 1.0,
+  "mean_margin": 301.75,
+  "points_minus_baseline": 0.5,
+  "margin_minus_baseline": 301.75,
+  "ci95": [
+   64.5,
+   732.75
+  ]
+ },
+ {
+  "policy": "ddqn_nomarket_0",
+  "opponent": "original",
+  "games": 8,
+  "wins": 8,
+  "ties": 0,
+  "losses": 0,
+  "win_rate": 1.0,
+  "mean_margin": 597.75,
+  "points_minus_baseline": 0.5,
+  "margin_minus_baseline": 597.75,
+  "ci95": [
+   211.0,
+   1192.75
+  ]
+ },
+ {
+  "policy": "ddqn_nomarket_1",
+  "opponent": "original",
+  "games": 8,
+  "wins": 8,
+  "ties": 0,
+  "losses": 0,
+  "win_rate": 1.0,
+  "mean_margin": 657.75,
+  "points_minus_baseline": 0.5,
+  "margin_minus_baseline": 657.75,
+  "ci95": [
+   208.5,
+   1228.75
+  ]
+ },
+ {
+  "policy": "ddqn_nomarket_2",
+  "opponent": "original",
+  "games": 8,
+  "wins": 8,
+  "ties": 0,
+  "losses": 0,
+  "win_rate": 1.0,
+  "mean_margin": 538.75,
+  "points_minus_baseline": 0.5,
+  "margin_minus_baseline": 538.75,
+  "ci95": [
+   310.5,
+   799.25
+  ]
+ },
+ {
+  "policy": "qlearn_0",
+  "opponent": "original",
+  "games": 8,
+  "wins": 8,
+  "ties": 0,
+  "losses": 0,
+  "win_rate": 1.0,
+  "mean_margin": 271.75,
+  "points_minus_baseline": 0.5,
+  "margin_minus_baseline": 271.75,
+  "ci95": [
+   209.5,
+   334.0
+  ]
+ },
+ {
+  "policy": "qlearn_1",
+  "opponent": "original",
+  "games": 8,
+  "wins": 8,
+  "ties": 0,
+  "losses": 0,
+  "win_rate": 1.0,
+  "mean_margin": 502.5,
+  "points_minus_baseline": 0.5,
+  "margin_minus_baseline": 502.5,
+  "ci95": [
+   335.5,
+   629.5
+  ]
+ },
+ {
+  "policy": "qlearn_2",
+  "opponent": "original",
+  "games": 8,
+  "wins": 8,
+  "ties": 0,
+  "losses": 0,
+  "win_rate": 1.0,
+  "mean_margin": 501.75,
+  "points_minus_baseline": 0.5,
+  "margin_minus_baseline": 501.75,
+  "ci95": [
+   340.0,
+   618.5
+  ]
+ },
+ {
+  "policy": "baseline",
+  "opponent": "dsm",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -30842.0,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": 0.0,
+  "ci95": [
+   0,
+   0
+  ]
+ },
+ {
+  "policy": "fixed_1",
+  "opponent": "dsm",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -30847.375,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": -5.375,
+  "ci95": [
+   -118.0,
+   84.375
+  ]
+ },
+ {
+  "policy": "fixed_2",
+  "opponent": "dsm",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -30826.0,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": 16.0,
+  "ci95": [
+   -437.5,
+   464.0
+  ]
+ },
+ {
+  "policy": "ddqn_market_0",
+  "opponent": "dsm",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -30846.125,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": -4.125,
+  "ci95": [
+   -115.75,
+   83.375
+  ]
+ },
+ {
+  "policy": "ddqn_market_1",
+  "opponent": "dsm",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -31084.0,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": -242.0,
+  "ci95": [
+   -744.5,
+   294.5
+  ]
+ },
+ {
+  "policy": "ddqn_market_2",
+  "opponent": "dsm",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -30844.75,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": -2.75,
+  "ci95": [
+   -376.0,
+   455.5
+  ]
+ },
+ {
+  "policy": "ddqn_nomarket_0",
+  "opponent": "dsm",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -30847.375,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": -5.375,
+  "ci95": [
+   -119.5,
+   85.875
+  ]
+ },
+ {
+  "policy": "ddqn_nomarket_1",
+  "opponent": "dsm",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -30952.5,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": -110.5,
+  "ci95": [
+   -244.25,
+   16.5
+  ]
+ },
+ {
+  "policy": "ddqn_nomarket_2",
+  "opponent": "dsm",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -30829.75,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": 12.25,
+  "ci95": [
+   -1.5,
+   31.75
+  ]
+ },
+ {
+  "policy": "qlearn_0",
+  "opponent": "dsm",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -30840.0,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": 2.0,
+  "ci95": [
+   2.0,
+   2.0
+  ]
+ },
+ {
+  "policy": "qlearn_1",
+  "opponent": "dsm",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -30979.25,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": -137.25,
+  "ci95": [
+   -398.5,
+   124.0
+  ]
+ },
+ {
+  "policy": "qlearn_2",
+  "opponent": "dsm",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -30969.125,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": -127.125,
+  "ci95": [
+   -265.125,
+   -17.0
+  ]
+ },
+ {
+  "policy": "baseline",
+  "opponent": "farmcore",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -28763.625,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": 0.0,
+  "ci95": [
+   0,
+   0
+  ]
+ },
+ {
+  "policy": "fixed_1",
+  "opponent": "farmcore",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -28796.375,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": -32.75,
+  "ci95": [
+   -67.5,
+   0.0
+  ]
+ },
+ {
+  "policy": "fixed_2",
+  "opponent": "farmcore",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -27514.25,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": 1249.375,
+  "ci95": [
+   -39.25,
+   3488.0
+  ]
+ },
+ {
+  "policy": "ddqn_market_0",
+  "opponent": "farmcore",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -26693.125,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": 2070.5,
+  "ci95": [
+   -67.5,
+   6286.0
+  ]
+ },
+ {
+  "policy": "ddqn_market_1",
+  "opponent": "farmcore",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -29020.5,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": -256.875,
+  "ci95": [
+   -677.0,
+   169.75
+  ]
+ },
+ {
+  "policy": "ddqn_market_2",
+  "opponent": "farmcore",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -28070.0,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": 693.625,
+  "ci95": [
+   162.625,
+   1368.5
+  ]
+ },
+ {
+  "policy": "ddqn_nomarket_0",
+  "opponent": "farmcore",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -28798.375,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": -34.75,
+  "ci95": [
+   -73.5,
+   0.0
+  ]
+ },
+ {
+  "policy": "ddqn_nomarket_1",
+  "opponent": "farmcore",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -28799.875,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": -36.25,
+  "ci95": [
+   -78.0,
+   0.0
+  ]
+ },
+ {
+  "policy": "ddqn_nomarket_2",
+  "opponent": "farmcore",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -28428.875,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": 334.75,
+  "ci95": [
+   18.0,
+   940.5
+  ]
+ },
+ {
+  "policy": "qlearn_0",
+  "opponent": "farmcore",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -27894.625,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": 869.0,
+  "ci95": [
+   10.0,
+   2587.0
+  ]
+ },
+ {
+  "policy": "qlearn_1",
+  "opponent": "farmcore",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -29048.75,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": -285.125,
+  "ci95": [
+   -734.75,
+   352.125
+  ]
+ },
+ {
+  "policy": "qlearn_2",
+  "opponent": "farmcore",
+  "games": 8,
+  "wins": 0,
+  "ties": 0,
+  "losses": 8,
+  "win_rate": 0.0,
+  "mean_margin": -28940.75,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": -177.125,
+  "ci95": [
+   -816.375,
+   223.25
+  ]
+ }
+]

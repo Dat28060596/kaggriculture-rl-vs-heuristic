@@ -1,0 +1,764 @@
+[
+ {
+  "family": "heuristic",
+  "name": "Heuristic (team agent)",
+  "members": [
+   "baseline"
+  ],
+  "opponent": "original",
+  "games": 16,
+  "wins": 1,
+  "ties": 14,
+  "mean_margin": 0.0,
+  "gain_vs_baseline": 0.0,
+  "ci_vs_baseline": [
+   0.0,
+   0.0
+  ],
+  "gain_vs_fixed_2": -331.75,
+  "ci_vs_fixed_2": [
+   -506.375,
+   -166.0
+  ]
+ },
+ {
+  "family": "heuristic",
+  "name": "Heuristic (team agent)",
+  "members": [
+   "baseline"
+  ],
+  "opponent": "dsm",
+  "games": 16,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -33227.25,
+  "gain_vs_baseline": 0.0,
+  "ci_vs_baseline": [
+   0.0,
+   0.0
+  ],
+  "gain_vs_fixed_2": 678.125,
+  "ci_vs_fixed_2": [
+   -1186.5,
+   2754.75
+  ]
+ },
+ {
+  "family": "heuristic",
+  "name": "Heuristic (team agent)",
+  "members": [
+   "baseline"
+  ],
+  "opponent": "farmcore",
+  "games": 16,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -28185.8125,
+  "gain_vs_baseline": 0.0,
+  "ci_vs_baseline": [
+   0.0,
+   0.0
+  ],
+  "gain_vs_fixed_2": 4394.6875,
+  "ci_vs_fixed_2": [
+   -488.4375,
+   10074.375
+  ]
+ },
+ {
+  "family": "sa_qlearn",
+  "name": "Standalone Q-learning",
+  "members": [
+   "sa_qlearn_0",
+   "sa_qlearn_1",
+   "sa_qlearn_2"
+  ],
+  "opponent": "original",
+  "games": 48,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -169922.125,
+  "gain_vs_baseline": -169922.125,
+  "ci_vs_baseline": [
+   -181120.02083333334,
+   -158473.35416666666
+  ],
+  "gain_vs_fixed_2": -170253.875,
+  "ci_vs_fixed_2": [
+   -181303.70833333334,
+   -158866.97916666666
+  ]
+ },
+ {
+  "family": "sa_qlearn",
+  "name": "Standalone Q-learning",
+  "members": [
+   "sa_qlearn_0",
+   "sa_qlearn_1",
+   "sa_qlearn_2"
+  ],
+  "opponent": "dsm",
+  "games": 48,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -186693.29166666666,
+  "gain_vs_baseline": -153466.04166666666,
+  "ci_vs_baseline": [
+   -164870.3125,
+   -142274.35416666666
+  ],
+  "gain_vs_fixed_2": -152787.91666666666,
+  "ci_vs_fixed_2": [
+   -164172.375,
+   -141393.45833333334
+  ]
+ },
+ {
+  "family": "sa_qlearn",
+  "name": "Standalone Q-learning",
+  "members": [
+   "sa_qlearn_0",
+   "sa_qlearn_1",
+   "sa_qlearn_2"
+  ],
+  "opponent": "farmcore",
+  "games": 48,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -167290.77083333334,
+  "gain_vs_baseline": -139104.95833333334,
+  "ci_vs_baseline": [
+   -148321.89583333334,
+   -128702.97916666667
+  ],
+  "gain_vs_fixed_2": -134710.27083333334,
+  "ci_vs_fixed_2": [
+   -144661.72916666666,
+   -124221.41666666667
+  ]
+ },
+ {
+  "family": "sa_ddqn_nomarket",
+  "name": "Standalone DDQN, no market",
+  "members": [
+   "sa_ddqn_nomarket_0",
+   "sa_ddqn_nomarket_1",
+   "sa_ddqn_nomarket_2"
+  ],
+  "opponent": "original",
+  "games": 48,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -151966.72916666666,
+  "gain_vs_baseline": -151966.72916666666,
+  "ci_vs_baseline": [
+   -165110.0,
+   -135548.97916666666
+  ],
+  "gain_vs_fixed_2": -152298.47916666666,
+  "ci_vs_fixed_2": [
+   -165408.625,
+   -135839.1875
+  ]
+ },
+ {
+  "family": "sa_ddqn_nomarket",
+  "name": "Standalone DDQN, no market",
+  "members": [
+   "sa_ddqn_nomarket_0",
+   "sa_ddqn_nomarket_1",
+   "sa_ddqn_nomarket_2"
+  ],
+  "opponent": "dsm",
+  "games": 48,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -172538.75,
+  "gain_vs_baseline": -139311.5,
+  "ci_vs_baseline": [
+   -149692.27083333334,
+   -127433.95833333333
+  ],
+  "gain_vs_fixed_2": -138633.375,
+  "ci_vs_fixed_2": [
+   -148110.375,
+   -127237.16666666667
+  ]
+ },
+ {
+  "family": "sa_ddqn_nomarket",
+  "name": "Standalone DDQN, no market",
+  "members": [
+   "sa_ddqn_nomarket_0",
+   "sa_ddqn_nomarket_1",
+   "sa_ddqn_nomarket_2"
+  ],
+  "opponent": "farmcore",
+  "games": 48,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -153455.625,
+  "gain_vs_baseline": -125269.8125,
+  "ci_vs_baseline": [
+   -135805.625,
+   -115240.5625
+  ],
+  "gain_vs_fixed_2": -120875.125,
+  "ci_vs_fixed_2": [
+   -135222.5625,
+   -106182.20833333333
+  ]
+ },
+ {
+  "family": "sa_ddqn_market",
+  "name": "Standalone DDQN, market",
+  "members": [
+   "sa_ddqn_market_0",
+   "sa_ddqn_market_1",
+   "sa_ddqn_market_2"
+  ],
+  "opponent": "original",
+  "games": 48,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -149814.39583333334,
+  "gain_vs_baseline": -149814.39583333334,
+  "ci_vs_baseline": [
+   -161107.72916666666,
+   -136935.95833333334
+  ],
+  "gain_vs_fixed_2": -150146.14583333334,
+  "ci_vs_fixed_2": [
+   -161333.45833333334,
+   -137269.97916666666
+  ]
+ },
+ {
+  "family": "sa_ddqn_market",
+  "name": "Standalone DDQN, market",
+  "members": [
+   "sa_ddqn_market_0",
+   "sa_ddqn_market_1",
+   "sa_ddqn_market_2"
+  ],
+  "opponent": "dsm",
+  "games": 48,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -177281.54166666666,
+  "gain_vs_baseline": -144054.29166666666,
+  "ci_vs_baseline": [
+   -155578.97916666666,
+   -132092.0625
+  ],
+  "gain_vs_fixed_2": -143376.16666666666,
+  "ci_vs_fixed_2": [
+   -154840.4375,
+   -131105.27083333334
+  ]
+ },
+ {
+  "family": "sa_ddqn_market",
+  "name": "Standalone DDQN, market",
+  "members": [
+   "sa_ddqn_market_0",
+   "sa_ddqn_market_1",
+   "sa_ddqn_market_2"
+  ],
+  "opponent": "farmcore",
+  "games": 48,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -152070.5,
+  "gain_vs_baseline": -123884.6875,
+  "ci_vs_baseline": [
+   -135381.79166666666,
+   -112753.8125
+  ],
+  "gain_vs_fixed_2": -119490.0,
+  "ci_vs_fixed_2": [
+   -134657.75,
+   -104461.89583333333
+  ]
+ },
+ {
+  "family": "qlearn",
+  "name": "Hybrid Q-learning",
+  "members": [
+   "qlearn_0",
+   "qlearn_1",
+   "qlearn_2"
+  ],
+  "opponent": "original",
+  "games": 48,
+  "wins": 41,
+  "ties": 0,
+  "mean_margin": 231.0625,
+  "gain_vs_baseline": 231.0625,
+  "ci_vs_baseline": [
+   85.04166666666667,
+   404.75
+  ],
+  "gain_vs_fixed_2": -100.6875,
+  "ci_vs_fixed_2": [
+   -186.3125,
+   -29.625
+  ]
+ },
+ {
+  "family": "qlearn",
+  "name": "Hybrid Q-learning",
+  "members": [
+   "qlearn_0",
+   "qlearn_1",
+   "qlearn_2"
+  ],
+  "opponent": "dsm",
+  "games": 48,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -33274.0,
+  "gain_vs_baseline": -46.75,
+  "ci_vs_baseline": [
+   -877.0208333333334,
+   878.6458333333334
+  ],
+  "gain_vs_fixed_2": 631.375,
+  "ci_vs_fixed_2": [
+   -391.8333333333333,
+   1927.7083333333333
+  ]
+ },
+ {
+  "family": "qlearn",
+  "name": "Hybrid Q-learning",
+  "members": [
+   "qlearn_0",
+   "qlearn_1",
+   "qlearn_2"
+  ],
+  "opponent": "farmcore",
+  "games": 48,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -30272.375,
+  "gain_vs_baseline": -2086.5625,
+  "ci_vs_baseline": [
+   -4512.708333333333,
+   -8.583333333333334
+  ],
+  "gain_vs_fixed_2": 2308.125,
+  "ci_vs_fixed_2": [
+   -896.25,
+   5812.791666666667
+  ]
+ },
+ {
+  "family": "ddqn_nomarket",
+  "name": "Hybrid DDQN, no market",
+  "members": [
+   "ddqn_nomarket_0",
+   "ddqn_nomarket_1",
+   "ddqn_nomarket_2"
+  ],
+  "opponent": "original",
+  "games": 48,
+  "wins": 35,
+  "ties": 0,
+  "mean_margin": 157.72916666666666,
+  "gain_vs_baseline": 157.72916666666666,
+  "ci_vs_baseline": [
+   72.66666666666667,
+   255.27083333333334
+  ],
+  "gain_vs_fixed_2": -174.02083333333334,
+  "ci_vs_fixed_2": [
+   -258.9583333333333,
+   -89.5
+  ]
+ },
+ {
+  "family": "ddqn_nomarket",
+  "name": "Hybrid DDQN, no market",
+  "members": [
+   "ddqn_nomarket_0",
+   "ddqn_nomarket_1",
+   "ddqn_nomarket_2"
+  ],
+  "opponent": "dsm",
+  "games": 48,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -33132.5625,
+  "gain_vs_baseline": 94.6875,
+  "ci_vs_baseline": [
+   -324.9791666666667,
+   544.5833333333334
+  ],
+  "gain_vs_fixed_2": 772.8125,
+  "ci_vs_fixed_2": [
+   -796.5,
+   2731.0416666666665
+  ]
+ },
+ {
+  "family": "ddqn_nomarket",
+  "name": "Hybrid DDQN, no market",
+  "members": [
+   "ddqn_nomarket_0",
+   "ddqn_nomarket_1",
+   "ddqn_nomarket_2"
+  ],
+  "opponent": "farmcore",
+  "games": 48,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -28061.645833333332,
+  "gain_vs_baseline": 124.16666666666667,
+  "ci_vs_baseline": [
+   -304.625,
+   681.9166666666666
+  ],
+  "gain_vs_fixed_2": 4518.854166666667,
+  "ci_vs_fixed_2": [
+   -362.1041666666667,
+   10106.625
+  ]
+ },
+ {
+  "family": "ddqn_market",
+  "name": "Hybrid DDQN, market",
+  "members": [
+   "ddqn_market_0",
+   "ddqn_market_1",
+   "ddqn_market_2"
+  ],
+  "opponent": "original",
+  "games": 48,
+  "wins": 33,
+  "ties": 6,
+  "mean_margin": 105.5,
+  "gain_vs_baseline": 105.5,
+  "ci_vs_baseline": [
+   38.708333333333336,
+   172.0
+  ],
+  "gain_vs_fixed_2": -226.25,
+  "ci_vs_fixed_2": [
+   -348.7916666666667,
+   -110.08333333333333
+  ]
+ },
+ {
+  "family": "ddqn_market",
+  "name": "Hybrid DDQN, market",
+  "members": [
+   "ddqn_market_0",
+   "ddqn_market_1",
+   "ddqn_market_2"
+  ],
+  "opponent": "dsm",
+  "games": 48,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -33409.25,
+  "gain_vs_baseline": -182.0,
+  "ci_vs_baseline": [
+   -963.0833333333334,
+   496.4791666666667
+  ],
+  "gain_vs_fixed_2": 496.125,
+  "ci_vs_fixed_2": [
+   -888.7916666666666,
+   2420.7916666666665
+  ]
+ },
+ {
+  "family": "ddqn_market",
+  "name": "Hybrid DDQN, market",
+  "members": [
+   "ddqn_market_0",
+   "ddqn_market_1",
+   "ddqn_market_2"
+  ],
+  "opponent": "farmcore",
+  "games": 48,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -28921.520833333332,
+  "gain_vs_baseline": -735.7083333333334,
+  "ci_vs_baseline": [
+   -1849.7708333333333,
+   372.2083333333333
+  ],
+  "gain_vs_fixed_2": 3658.9791666666665,
+  "ci_vs_fixed_2": [
+   -1248.7916666666667,
+   9147.0
+  ]
+ },
+ {
+  "family": "fixed_1",
+  "name": "Rule: sell surplus",
+  "members": [
+   "fixed_1"
+  ],
+  "opponent": "original",
+  "games": 16,
+  "wins": 13,
+  "ties": 2,
+  "mean_margin": 191.75,
+  "gain_vs_baseline": 191.75,
+  "ci_vs_baseline": [
+   78.25,
+   337.25
+  ],
+  "gain_vs_fixed_2": -140.0,
+  "ci_vs_fixed_2": [
+   -215.125,
+   -64.625
+  ]
+ },
+ {
+  "family": "fixed_1",
+  "name": "Rule: sell surplus",
+  "members": [
+   "fixed_1"
+  ],
+  "opponent": "dsm",
+  "games": 16,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -33429.5,
+  "gain_vs_baseline": -202.25,
+  "ci_vs_baseline": [
+   -704.0,
+   111.625
+  ],
+  "gain_vs_fixed_2": 475.875,
+  "ci_vs_fixed_2": [
+   -1340.625,
+   2652.0
+  ]
+ },
+ {
+  "family": "fixed_1",
+  "name": "Rule: sell surplus",
+  "members": [
+   "fixed_1"
+  ],
+  "opponent": "farmcore",
+  "games": 16,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -27769.1875,
+  "gain_vs_baseline": 416.625,
+  "ci_vs_baseline": [
+   -57.25,
+   1120.375
+  ],
+  "gain_vs_fixed_2": 4811.3125,
+  "ci_vs_fixed_2": [
+   -104.125,
+   10401.25
+  ]
+ },
+ {
+  "family": "fixed_2",
+  "name": "Rule: sell all",
+  "members": [
+   "fixed_2"
+  ],
+  "opponent": "original",
+  "games": 16,
+  "wins": 15,
+  "ties": 0,
+  "mean_margin": 331.75,
+  "gain_vs_baseline": 331.75,
+  "ci_vs_baseline": [
+   166.0,
+   506.375
+  ],
+  "gain_vs_fixed_2": 0.0,
+  "ci_vs_fixed_2": [
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "family": "fixed_2",
+  "name": "Rule: sell all",
+  "members": [
+   "fixed_2"
+  ],
+  "opponent": "dsm",
+  "games": 16,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -33905.375,
+  "gain_vs_baseline": -678.125,
+  "ci_vs_baseline": [
+   -2754.75,
+   1186.5
+  ],
+  "gain_vs_fixed_2": 0.0,
+  "ci_vs_fixed_2": [
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "family": "fixed_2",
+  "name": "Rule: sell all",
+  "members": [
+   "fixed_2"
+  ],
+  "opponent": "farmcore",
+  "games": 16,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -32580.5,
+  "gain_vs_baseline": -4394.6875,
+  "ci_vs_baseline": [
+   -10074.375,
+   488.4375
+  ],
+  "gain_vs_fixed_2": 0.0,
+  "ci_vs_fixed_2": [
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "family": "sa_goal_best",
+  "name": "Executor, fixed goal (best)",
+  "members": [
+   "sa_goal_hold"
+  ],
+  "opponent": "original",
+  "games": 16,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -149362.75,
+  "gain_vs_baseline": -149362.75,
+  "ci_vs_baseline": [
+   -163826.75,
+   -131324.125
+  ],
+  "gain_vs_fixed_2": -149694.5,
+  "ci_vs_fixed_2": [
+   -164128.375,
+   -131606.5
+  ]
+ },
+ {
+  "family": "sa_goal_best",
+  "name": "Executor, fixed goal (best)",
+  "members": [
+   "sa_goal_hold"
+  ],
+  "opponent": "dsm",
+  "games": 16,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -171480.625,
+  "gain_vs_baseline": -138253.375,
+  "ci_vs_baseline": [
+   -151424.5625,
+   -125081.4375
+  ],
+  "gain_vs_fixed_2": -137575.25,
+  "ci_vs_fixed_2": [
+   -149168.0625,
+   -125132.875
+  ]
+ },
+ {
+  "family": "sa_goal_best",
+  "name": "Executor, fixed goal (best)",
+  "members": [
+   "sa_goal_hold"
+  ],
+  "opponent": "farmcore",
+  "games": 16,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -154111.5625,
+  "gain_vs_baseline": -125925.75,
+  "ci_vs_baseline": [
+   -136988.75,
+   -115821.8125
+  ],
+  "gain_vs_fixed_2": -121531.0625,
+  "ci_vs_fixed_2": [
+   -136565.8125,
+   -106537.125
+  ]
+ },
+ {
+  "family": "sa_goal_random",
+  "name": "Executor, random goal",
+  "members": [
+   "sa_goal_random"
+  ],
+  "opponent": "original",
+  "games": 16,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -163703.1875,
+  "gain_vs_baseline": -163703.1875,
+  "ci_vs_baseline": [
+   -173514.0625,
+   -151980.5625
+  ],
+  "gain_vs_fixed_2": -164034.9375,
+  "ci_vs_fixed_2": [
+   -173827.5,
+   -152324.1875
+  ]
+ },
+ {
+  "family": "sa_goal_random",
+  "name": "Executor, random goal",
+  "members": [
+   "sa_goal_random"
+  ],
+  "opponent": "dsm",
+  "games": 16,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -182211.3125,
+  "gain_vs_baseline": -148984.0625,
+  "ci_vs_baseline": [
+   -159660.0,
+   -135299.1875
+  ],
+  "gain_vs_fixed_2": -148305.9375,
+  "ci_vs_fixed_2": [
+   -159594.9375,
+   -133996.125
+  ]
+ },
+ {
+  "family": "sa_goal_random",
+  "name": "Executor, random goal",
+  "members": [
+   "sa_goal_random"
+  ],
+  "opponent": "farmcore",
+  "games": 16,
+  "wins": 0,
+  "ties": 0,
+  "mean_margin": -161817.0625,
+  "gain_vs_baseline": -133631.25,
+  "ci_vs_baseline": [
+   -145754.25,
+   -118481.8125
+  ],
+  "gain_vs_fixed_2": -129236.5625,
+  "ci_vs_fixed_2": [
+   -143761.125,
+   -112001.9375
+  ]
+ }
+]

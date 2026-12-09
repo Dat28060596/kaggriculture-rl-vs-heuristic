@@ -1,0 +1,14 @@
+﻿WHEAT: 288 games ok, 0 errors
+policy           opp          W-T-L  win%   margin pts-base    gain        95% CI gain
+baseline         original    1-30-1     3        0    +0.00      +0           [+0, +0]
+wheat_c70        original    1-0-31     3     -274    -0.47    -274         [-520, -1]
+wheat_none       original    1-30-1     3        0    +0.00      +0           [+0, +0]
+
+baseline         dsm         0-0-32     0   -33609    +0.00      +0           [+0, +0]
+wheat_c70        dsm         0-0-32     0   -32856    +0.00    +752     [-4995, +5666]
+wheat_none       dsm         0-0-32     0   -32350    +0.00   +1259      [-916, +3310]
+
+baseline         farmcore    0-0-32     0   -28609    +0.00      +0           [+0, +0]
+wheat_c70        farmcore    0-0-32     0   -28609    +0.00      +0           [+0, +0]
+wheat_none       farmcore    0-0-32     0   -28609    +0.00      +0           [+0, +0]
+

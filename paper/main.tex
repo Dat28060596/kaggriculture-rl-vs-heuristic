@@ -1,0 +1,502 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T5,T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{lmodern,microtype}
+\usepackage{amsmath,booktabs,graphicx,array}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,urlcolor=blue,citecolor=blue,linkcolor=blue}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.4em}
+\setlength{\emergencystretch}{2em}
+\title{\textbf{Kaggriculture: Can Reinforcement Learning Beat a\\
+Carefully Designed Heuristic Farming Agent?}}
+\author{Nguyễn Viết Đạt \quad Đào Đình Thanh \quad Nguyễn Nhật Việt Hà\\
+Lê Đức Anh Toàn \quad Phạm Trần Minh Anh\\[0.3em]
+Vietnamese--German University}
+\date{23 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We ask whether a reinforcement-learning (RL) or hybrid agent can outperform a carefully
+designed heuristic agent in Kaggriculture, a two-player farming game with a shared market.
+We compare the heuristic with tabular Q-learning and Double DQN in two designs. In the
+\emph{standalone} design, the learner chooses one of five daily goals and a simple
+rule-based executor plays the game. In the \emph{hybrid} design, the learner chooses a
+daily selling mode and the heuristic still makes every other decision. All 18 learners
+(3 algorithms $\times$ 2 designs $\times$ 3 training runs) use the same reward, training
+games and held-out test seeds. Standalone learners lose every test game. They end with
+about the 3,000 coins they started with, no better than an agent that does nothing,
+because the simple executor they control barely earns money. Every hybrid
+learner beats the heuristic it is built on, by 26 to 264 coins per game on average.
+However, a fixed rule with no learning, ``sell all available products every day'', beats
+the heuristic by 332 coins and is significantly better than all nine hybrid learners.
+Against two strong published agents, DSM and Farmcore, no method wins a game. In this
+study, RL improves the heuristic only as a small layer on top of it, and simple rules in
+the same layer do better.
+\end{abstract}
+
+%======================================================================
+\section{Introduction}
+Kaggriculture is a farming game for two players \cite{kaggle}. Each player has a
+$10\times10$ farm, workers, crops and animals. Both players sell into one shared market,
+so one player's sales lower the price for the other. A game lasts 30 days of 24 turns
+(719 action turns). The player with more money at the end wins. An \emph{agent} is a
+program that chooses every action.
+
+Our team first built a heuristic agent: a long program of hand-written farming, buying
+and selling rules. We also trained simple RL agents. Our supervisor asked us to focus the
+project on one question:
+
+\begin{quote}
+\textbf{Can a reinforcement-learning or hybrid agent outperform a carefully designed
+heuristic agent in a dynamic farming and market environment?}
+\end{quote}
+
+We split it into four smaller questions:
+\begin{enumerate}
+\item[\textbf{Q1}] Does RL that controls the whole game (standalone) beat the heuristic?
+\item[\textbf{Q2}] Does RL that controls one decision layer on top of the heuristic (hybrid) beat it?
+\item[\textbf{Q3}] Does giving the learner market prices and market stock help?
+\item[\textbf{Q4}] Do the results hold against stronger opponents, DSM and Farmcore?
+\end{enumerate}
+We also test one part of the heuristic that our proposal described as a market trick:
+buying and selling 70 wheat on the first turn.
+
+%======================================================================
+\section{Related Work}
+\textbf{RL in agriculture.} Farming decisions have delayed effects: planting, feeding
+and selling change what is possible days later. RL suits this because it learns
+long-term policies rather than one-step predictions. Gautron et al.\ \cite{gautron2022}
+reviewed RL for crop management and found the field still small. Most studies use
+simulators, because trial and error on real farms is slow and costly. Farm-gym
+\cite{farmgym} and gym-DSSAT \cite{gymdssat} provide such simulators for crop, soil and
+weather control. They focus on agronomy for a single farm. They do not include a shared
+market, an opponent, worker movement or livestock.
+
+\textbf{Value-based RL.} Q-learning \cite{qlearning} stores one value per state and
+action, so it works only when the state is small. DQN \cite{dqn} replaces the table with
+a neural network. Standard DQN tends to overestimate action values. Double DQN
+\cite{ddqn} reduces this by choosing the next action with one network and scoring it with
+another. We use both: tabular Q-learning as the simple baseline, Double DQN as the
+neural method.
+
+\textbf{Hierarchy and hybrid agents.} Hierarchical RL splits a long task into
+higher-level choices that last many steps \cite{options,hdqn}. In the options framework
+\cite{options}, a high-level policy picks an \emph{option}, and that option runs a
+lower-level policy until it ends. Residual policy learning \cite{residual} is a related
+idea: a learned policy corrects a hand-written controller instead of replacing it. Our
+hybrid agent follows this pattern. The learner makes one high-level choice per day, and
+the heuristic produces every per-turn action.
+
+\textbf{Opponents and markets.} With two learning or adaptive players, the result of an
+action depends on what the opponent does. This makes the problem non-stationary
+\cite{marlsurvey}. A policy that beats one opponent can lose to another, so agents
+should be tested against several opponents. The AI Economist \cite{aieconomist} studies
+RL agents in a simulated economy with trading. It does not model farm production.
+
+\textbf{Kaggriculture solutions.} Two top competition teams published their agents.
+Farmcore \cite{farmcore,farmcorewriteup} trained a Transformer to copy expert games
+(behavioural cloning). DSM \cite{dsm,weights,dsmwriteup} combined copying expert games,
+self-play with PPO \cite{ppo}, and hand-written rules. We use both, unchanged, as
+strong opponents.
+
+\begin{table}[ht]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{p{2.6cm}p{2.6cm}p{2.4cm}p{2.0cm}p{0.8cm}p{3.2cm}}
+\toprule
+Work & Environment & Method & Decision & Opp. & Gap for our question\\
+\midrule
+Gautron et al.\ \cite{gautron2022} & Review of crop simulators & RL (survey) & Irrigation, fertiliser & No & No market or opponent\\
+Farm-gym \cite{farmgym} & Modular farm games & RL benchmark & Agronomic control & No & No shared market or workers\\
+gym-DSSAT \cite{gymdssat} & DSSAT crop model & RL (e.g.\ PPO) & Fertiliser, irrigation & No & Single field, single agent\\
+Double DQN \cite{ddqn} & Atari games & Value-based RL & Low-level actions & No & Not farming\\
+Options \cite{options} & General MDPs & Hierarchical RL & Temporally extended & No & Framework only\\
+Residual RL \cite{residual} & Robot control & RL on top of controller & Corrections & No & Not a game or market\\
+AI Economist \cite{aieconomist} & Simulated economy & Multi-agent RL & Trade, labour, tax & Yes & No farm production\\
+Farmcore \cite{farmcorewriteup} & Kaggriculture & Behavioural cloning & Every turn & Yes & No RL--heuristic comparison\\
+DSM \cite{dsmwriteup} & Kaggriculture & Cloning + PPO + rules & Every turn & Yes & Not an RL-vs-heuristic study\\
+\midrule
+This work & Kaggriculture & Q-learning, DDQN, hybrid & Daily goal or sell mode & Yes & --\\
+\bottomrule
+\end{tabular}
+\caption{Related work. ``Opp.'' means the agent plays against an opponent.}
+\label{tab:related}
+\end{table}
+
+\textbf{Research gap.} Most RL studies in agriculture look at one decision, such as
+irrigation or fertiliser, on one farm. Few test RL where production, workers, money and a
+shared market with an opponent all interact. We did not find a controlled comparison
+between RL agents and a strong hand-written agent in such a setting. This study gives one
+such comparison, for one game, with a small training budget.
+
+%======================================================================
+\section{Problem Formulation}
+\subsection{Game}
+Each turn, an agent sends one command per worker (move, plant, water, harvest, feed,
+collect) and a list of market orders (buy seeds, animals, wheat or land; hire workers;
+sell products). Prices react to supply: when many units of a product are sold, its price
+falls. Both players see the same market. The engine is a fixed local copy of the official
+game, checked against the official SDK on full games.
+
+\subsection{Decision levels}
+We separate two levels, as our supervisor requested.
+\begin{itemize}
+\item \textbf{High level (learned):} one choice at the start of each game day,
+$d=0,\dots,29$. The choice stays fixed for the 24 turns of that day. A game therefore
+has 30 decisions.
+\item \textbf{Low level (rules):} every per-turn worker command and market order. These
+come from hand-written code: the heuristic agent (hybrid design) or a simple executor
+(standalone design).
+\end{itemize}
+In options terms \cite{options}, each daily choice is an option that runs for 24 turns.
+
+\subsection{State}
+The state $s_d$ is read at the start of day $d$. We use three state versions:
+\begin{itemize}
+\item \textbf{No market (15 inputs):} day, own money, money lead over the opponent,
+amount in the shed, lead change since the last decision, wheat, fertiliser, number of
+animals, and stock of the seven products for sale (carrot, tomato, strawberry, melon,
+egg, milk, wool).
+\item \textbf{Market (29 inputs):} the 15 inputs above plus the market price and market
+stock of the seven products.
+\item \textbf{Table (72 states):} for tabular Q-learning, 6 day blocks $\times$ 4 lead
+bands ($<-2000$, $<0$, $\le 2000$, $>2000$ coins) $\times$ 3 shed bands ($<10$,
+$\le 40$, $>40$ units).
+\end{itemize}
+All inputs are scaled to similar ranges and clipped to $[-10,10]$.
+
+\subsection{Actions}
+\textbf{Hybrid.} The learner picks a selling mode $a\in\{0,1,2\}$:
+0 = keep the heuristic's own sales; 1 = also sell each product above a 10-unit reserve;
+2 = also sell all available stock of the seven products. The heuristic still makes every
+buying, planting, feeding and worker decision.
+
+\textbf{Standalone.} The learner picks a goal $a\in\{$CROP, LIVESTOCK, SELL, INVEST,
+HOLD$\}$. A simple executor turns the goal into worker commands and market orders.
+HOLD only maintains existing crops and animals. Goals the farm cannot support at that
+moment are masked out: SELL when there is nothing to sell, CROP with under 10 coins and
+no seeds or plants, LIVESTOCK with under 300 coins and no goose or coop, and INVEST
+(hire a worker) when the farm already has 3 workers or cannot pay.
+
+\subsection{Reward}
+Let $L_d$ be our money minus the opponent's money at the end of day $d$, with
+$L_{-1}=0$. Let $z\in\{+1,0,-1\}$ be the final result (win, tie, loss). The reward for
+the decision on day $d$ is
+\begin{equation}
+r_d \;=\; \frac{L_d - L_{d-1}}{3000} \;+\; \mathbf{1}[d=29]\, z .
+\end{equation}
+The first term rewards gaining ground on the opponent each day. The second term rewards
+winning. Our proposal listed six reward terms (wealth change, farming progress,
+harvest revenue, resource cost, crop loss, delay). We replaced them with this single
+measurable signal. The lead already includes all money effects, and each extra term
+would need its own weight that we could not justify.
+
+%======================================================================
+\section{Agents}
+\textbf{Heuristic (team agent).} Our main baseline. It follows recorded opening routes,
+then many reactive rule layers: crop and livestock choices, worker jobs, feeding,
+resource reserves, safety checks against invalid actions, opponent-aware selling, and an
+end-game planner that searches the last turns. It does not learn.
+
+\textbf{Standalone learners.} Tabular Q-learning (72 states) and Double DQN with and
+without market inputs, using the five goals and the executor above. The executor comes
+from our earlier experiments and is much simpler than the heuristic.
+
+\textbf{Hybrid learners.} The same three learners choose a daily selling mode on top of
+the unchanged heuristic.
+
+\textbf{Fixed-rule controls.} \emph{Sell surplus} always uses hybrid mode 1, and
+\emph{sell all} always uses mode 2. For the standalone design we run the executor with
+each fixed goal and with a uniformly random allowed goal. These controls show how much
+of each result comes from learning.
+
+\textbf{External opponents.} DSM (third place) and Farmcore, using the authors' published
+code and model weights without changes \cite{dsm,weights,farmcore}.
+
+\textbf{Learner settings.} Double DQN: two hidden layers of 64 units, learning rate
+$3\times10^{-4}$, discount $\gamma=0.99$, batch 64, replay buffer 20,000, 128 warm-up
+samples, target network updated every 100 updates \cite{ddqn}. Q-learning: step size
+$\alpha=0.1$, $\gamma=0.99$. Both explore with $\varepsilon$ starting at 1 and multiplied
+by 0.98 after each game, down to 0.05.
+
+%======================================================================
+\section{Experimental Protocol}
+\textbf{Training.} Each learner trains for 240 games. In every block of 8 games, it plays
+6 against the heuristic, 1 against DSM and 1 against Farmcore. The seat changes in a fixed
+pattern. We train 3 independent runs (replicas) of each learner, so there are 9 hybrid and
+9 standalone learners. Each standalone learner uses exactly the training seeds, opponent
+order and seats of its hybrid twin. All training and test seeds were drawn and saved in a
+frozen manifest, with file hashes of the code, before training started. We fixed in
+advance that the policy after game 240 is the one we test.
+
+\textbf{Learning curves.} Every 20 games we save a snapshot. Each snapshot plays the
+heuristic on 4 separate curve seeds, in both seats.
+
+\textbf{Final test.} Every final policy, control and the heuristic itself plays 8 held-out
+test seeds, in both seats, against the heuristic, DSM and Farmcore: 16 games per
+opponent. No test seed was used in training, curves or development. All 1,296 test games
+finished without errors.
+
+\textbf{Statistics.} We compare each policy with the heuristic on the same seed and seat
+(paired difference in final money lead). We estimate 95\% confidence intervals (CIs) by
+resampling whole seeds 10,000 times. Both seats, and all replicas of a family, stay
+together. Swapping seats gives the same final money in 75--90\% of seed pairs, so the 16
+games per opponent are close to 8 independent results. For that reason we report CIs, and
+we treat win counts only as a description.
+
+%======================================================================
+\section{Results}
+\subsection{The ladder: heuristic, standalone RL, hybrid RL}
+\input{results_v4/ladder.tex}
+
+Table~\ref{tab:ladder} answers Q1 and Q2.
+
+\textbf{Q1, standalone.} No standalone learner wins a test game. Against each opponent, each
+one finishes 120,000 to 175,000 coins below the heuristic's result in the same game. \input{results_v4/goals_text.tex}
+
+\textbf{Q2, hybrid.} All nine hybrid learners beat the heuristic on average. The gain is
+small, a few hundred coins per game, and comes from selling earlier into the shared
+market before the opponent does. The fixed \emph{sell all} rule gains more than every learner
+(Table~\ref{tab:hybrid}). For every one of the nine hybrid learners, the 95\% CI of
+``learner minus sell all'' is below zero. The learners settle on mixtures of the two
+fixed rules. Some match \emph{sell surplus} in up to 16 of 48 games, but none learns to
+always sell everything.
+
+\input{results_v4/hybrid.tex}
+
+\textbf{Q3, market inputs.} Within the hybrid design, Double DQN with and without market
+inputs give similar gains, and the CIs overlap widely. With three replicas we cannot
+detect any benefit from market data. The standalone design shows the same.
+
+\subsection{Learning curves}
+Figure~\ref{fig:curves} shows the snapshots against the heuristic. For hybrid learners,
+the average of the 3 replicas is already close to its final level by game 20 and does not
+improve after that; single replicas move up and down between snapshots. Standalone learners
+stay near $-165{,}000$ from game 20 to game 240. Neither design shows steady learning in
+240 games.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{figures/v4_learning_curves.png}\\[0.5em]
+\includegraphics[width=\linewidth]{figures/sa_learning_curves.png}
+\caption{Learning curves against the heuristic. Top: hybrid learners, with the two fixed
+rules as dashed and dotted lines. Bottom: standalone learners. Left: average final lead
+of each saved policy on 4 curve seeds, both seats. Middle: win rate. Right: lead during
+training games (15-game moving average). Thin lines are single replicas; thick lines are
+the average of 3 replicas.}
+\label{fig:curves}
+\end{figure}
+
+\subsection{Q4: stronger opponents}
+Against DSM and Farmcore, every policy loses all 16 games. The heuristic finishes about
+33,000 coins behind DSM and 28,000 behind Farmcore. Selling modes do not change the
+DSM result beyond noise. Against Farmcore, aggressive selling can cost thousands of coins:
+\emph{sell all} changes the lead by $-4{,}395$ (CI $[-10{,}074, +488]$), and the three
+hybrid Q-learning replicas together by $-2{,}087$ (CI $[-4{,}513, -9]$), as
+Table~\ref{tab:ladder} shows. On earlier seeds, \emph{sell all} gained
+against Farmcore instead, so this effect is large but not stable.
+
+Earlier diagnosis on development seeds shows why selling cannot close the gap. DSM buys
+all three extra land plots by day 10 (our heuristic buys two), invests until about day
+14, and then earns 7,000--10,000 coins per day, against about 5,000 for the heuristic.
+Our heuristic's production follows recorded routes and does not react to the opponent.
+Even choosing the best of the 41 recorded routes for each game after seeing the result
+improves the margin by only about 5,000 coins against DSM and 7,100 against Farmcore,
+far less than the gap.
+
+\subsection{The turn-0 wheat cycle}
+Our proposal described buying and selling 70 wheat on turn 0 to raise the price for the
+opponent. We tested the heuristic with no cycle and with the full 70-unit cycle on 16
+seeds, both seats, against all three opponents (288 games). Only the turn-0 market orders
+change.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{lccc}
+\toprule
+Variant & vs heuristic & vs DSM & vs Farmcore\\
+\midrule
+No cycle & identical games & $+1{,}259$ $[-916, +3{,}310]$ & identical games\\
+Buy 70, sell 70 & $-274$ $[-520, -1]$ & $+752$ $[-4{,}995, +5{,}666]$ & identical games\\
+\bottomrule
+\end{tabular}
+\caption{Change in final lead versus the submitted heuristic (coins, 95\% CI over 16 seeds).}
+\label{tab:wheat}
+\end{table}
+
+The cycle never helps. Against the heuristic itself it costs 16 coins on turn 0 and
+saves the opponent 16, which is enough to lose 31 of 32 close mirror games. Against
+Farmcore it buys and sells at the same price, so nothing changes. Against DSM, both
+changes are within noise. We therefore drop this trick. (This test reused the 8 final-test
+seeds after the main test had finished; it did not influence any choice in the main
+test.)
+
+\subsection{Earlier comparison of fixed agents}
+Before this study we ran a separate comparison of five fixed agents (3,840 games on 64
+other seeds). That experiment used older standalone learners: 9 inputs, 128 training
+games, and a reward based on own money change rather than lead. Its numbers are not
+comparable with the tables above, and we report it only as background on opponent
+strength.
+
+\input{comparison_results/short_table.tex}
+
+DSM won every game against our heuristic and the older learners, and 117 of 128 against
+Farmcore. Our heuristic beat both older learners in every game.
+
+%======================================================================
+\section{Discussion}
+\textbf{Answer to the research question.} In our setting, RL did not outperform the
+carefully designed heuristic on its own. Standalone RL lost by a very large margin. The controls show why: the
+simple executor it controls barely earns money, so the learners finished level with an
+agent that does nothing. This part of the study therefore tests our executor more than
+it tests RL. A fair standalone test would need an executor that can run a full farm. RL as a high-level layer on top of the heuristic did beat the
+heuristic, but only by a few hundred coins, and a fixed rule in the same layer did
+better. The useful knowledge in the hybrid is the heuristic itself plus the simple idea
+``sell earlier in a shared market''. The learners found part of that idea, but not all
+of it.
+
+\textbf{Why learning added little.} Three reasons seem likely. First, the action sets are
+small and coarse, so a fixed rule can already be close to the best choice. Second, 240
+games give only 7,200 decisions, and rewards from one day are noisy because of the
+opponent's sales. Third, the gap to DSM and Farmcore is in production and investment,
+which our hybrid layer cannot change.
+
+\textbf{What the comparison shows.} A hybrid design is a safe way to add learning to a
+strong rule-based agent, because the agent cannot drop below the rules by much. A
+standalone learner must first discover basic farming, which our budget does not allow.
+This matches the idea behind hierarchical and residual RL \cite{options,residual}.
+
+%======================================================================
+\section{Limitations}
+\begin{itemize}
+\item \textbf{Small test set.} 8 test seeds, and seat swaps often repeat the same game. CIs
+are wide for DSM and Farmcore.
+\item \textbf{Small budget.} 240 training games per learner and 3 replicas. Longer training
+or larger action sets might change the result.
+\item \textbf{Weak executor.} The standalone executor farms six tiles and ends near its
+starting money even with the best goals we found. The standalone result is therefore
+about this design, not about standalone RL in general.
+\item \textbf{Fixed opponents.} DSM, Farmcore and the heuristic do not adapt. We did not
+test self-play or a league of opponents.
+\item \textbf{Metrics not logged.} Our supervisor asked for invalid actions, resource
+efficiency and time per turn. These were not logged for the learners in this study; only
+final money, lead and wins were. Informal timing gives about 0.8\,ms per call for the
+heuristic, but we did not measure it under competition conditions.
+\end{itemize}
+
+%======================================================================
+\section{Conclusion}
+We built a controlled comparison of a heuristic farming agent, standalone RL and hybrid
+RL, with the same reward, training games and held-out seeds. Standalone Q-learning and
+Double DQN lost every game and did no better than doing nothing, because their executor
+barely earns money. Hybrid learners beat the heuristic slightly, but a fixed
+``sell all'' rule beat every hybrid learner. Market inputs gave no detectable benefit. No
+method won against the published DSM or Farmcore agents, whose advantage comes from
+production and investment, not from selling. The first-turn wheat cycle gave no benefit.
+
+Future work: (1) log invalid actions, resource efficiency and time per turn in a final
+evaluation with more seeds; (2) give the high-level learner production and investment
+choices, not only selling; (3) train against a changing league of opponents; (4) as an
+optional extension, add small learned layers on top of the published DSM agent.
+
+\textbf{Reproduction.} Code, frozen manifests, raw game records and analysis scripts are
+in the research package (\texttt{team\_vs\_published}). \texttt{FINDINGS.md} lists every
+experiment. \texttt{route\_sweep.py} runs the games; \texttt{analyze\_v4.py} rebuilds the
+tables and figures.
+
+%======================================================================
+\begin{thebibliography}{99}
+\bibitem{kaggle}
+Kaggle. Kaggriculture: competition overview. 2026.
+\url{https://www.kaggle.com/competitions/kaggriculture/overview}. Accessed 3 Oct.\ 2026.
+
+\bibitem{gautron2022}
+R. Gautron, O.-A. Maillard, P. Preux, M. Corbeels, and R. Sabbadin. Reinforcement learning
+for crop management support: review, prospects and challenges. \emph{Computers and
+Electronics in Agriculture}, 200:107182, 2022.
+\href{https://doi.org/10.1016/j.compag.2022.107182}{doi:10.1016/j.compag.2022.107182}.
+
+\bibitem{farmgym}
+O.-A. Maillard, T. Mathieu, and D. Basu. Farm-gym: a modular reinforcement learning
+platform for stochastic agronomic games. In \emph{Artificial Intelligence for
+Agriculture and Food Systems}, 2023.
+
+\bibitem{gymdssat}
+R. Gautron, E. J. Padrón, P. Preux, J. Bigot, O.-A. Maillard, and D. Emukpere.
+gym-DSSAT: a crop model turned into a reinforcement learning environment.
+arXiv:2207.03270, 2022. \url{https://arxiv.org/abs/2207.03270}.
+
+\bibitem{qlearning}
+C. Watkins and P. Dayan. Q-learning. \emph{Machine Learning}, 8:279--292, 1992.
+\href{https://doi.org/10.1007/BF00992698}{doi:10.1007/BF00992698}.
+
+% TODO verify
+\bibitem{dqn}
+V. Mnih et al. Human-level control through deep reinforcement learning. \emph{Nature},
+518:529--533, 2015.
+
+\bibitem{ddqn}
+H. van Hasselt, A. Guez, and D. Silver. Deep reinforcement learning with Double
+Q-learning. In \emph{Proc.\ AAAI}, pages 2094--2100, 2016.
+\href{https://doi.org/10.1609/aaai.v30i1.10295}{doi:10.1609/aaai.v30i1.10295}.
+
+\bibitem{options}
+R. S. Sutton, D. Precup, and S. Singh. Between MDPs and semi-MDPs: a framework for
+temporal abstraction in reinforcement learning. \emph{Artificial Intelligence},
+112(1--2):181--211, 1999.
+\href{https://doi.org/10.1016/S0004-3702(99)00052-1}{doi:10.1016/S0004-3702(99)00052-1}.
+
+% TODO verify
+\bibitem{hdqn}
+T. D. Kulkarni, K. Narasimhan, A. Saeedi, and J. Tenenbaum. Hierarchical deep
+reinforcement learning: integrating temporal abstraction and intrinsic motivation. In
+\emph{Advances in Neural Information Processing Systems}, 2016.
+
+% TODO verify
+\bibitem{residual}
+T. Silver, K. Allen, J. Tenenbaum, and L. Kaelbling. Residual policy learning.
+arXiv:1812.06298, 2018. \url{https://arxiv.org/abs/1812.06298}.
+
+\bibitem{marlsurvey}
+P. Hernandez-Leal, B. Kartal, and M. E. Taylor. A survey and critique of multiagent deep
+reinforcement learning. \emph{Autonomous Agents and Multi-Agent Systems}, 33:750--797,
+2019. \href{https://doi.org/10.1007/s10458-019-09421-1}{doi:10.1007/s10458-019-09421-1}.
+
+% TODO verify
+\bibitem{aieconomist}
+S. Zheng et al. The AI Economist: improving equality and productivity with AI-driven tax
+policies. arXiv:2004.13332, 2020. \url{https://arxiv.org/abs/2004.13332}.
+
+\bibitem{ppo}
+J. Schulman et al. Proximal policy optimization algorithms. arXiv:1707.06347, 2017.
+\url{https://arxiv.org/abs/1707.06347}.
+
+\bibitem{farmcore}
+Farmcore team. Code and training notes. Commit \texttt{bf58b153615e}.
+\url{https://github.com/B3tMy3x/farmcore-kaggriculture}.
+Model: \url{https://www.kaggle.com/models/betmyex/farmcore-kaggriculture-agent}.
+
+% TODO verify exact writeup title
+\bibitem{farmcorewriteup}
+Farmcore team. Farmcore: a one-pass Transformer trained on what top agents do.
+Kaggriculture competition writeup, 2026.
+\url{https://www.kaggle.com/competitions/kaggriculture/writeups/farmcore-a-one-pass-transformer-trained-on-what-t}.
+
+\bibitem{dsm}
+Team DSM. Kaggriculture third-place solution. Commit \texttt{91bacb766bfa}.
+\url{https://github.com/seven320/kaggriculture-3rd-place-solution}.
+
+% TODO verify exact writeup title
+\bibitem{dsmwriteup}
+Team DSM. Kaggriculture 3rd place: DSM solution. Kaggriculture competition writeup, 2026.
+\url{https://www.kaggle.com/competitions/kaggriculture/writeups/kaggriculture-3rd-place-dsm-solution}.
+
+\bibitem{weights}
+Team DSM / denden12. Published gen70 model weights.
+\url{https://www.kaggle.com/datasets/denden12/kaggriculture-dsm-3rd-place-weights}.
+\end{thebibliography}
+\end{document}

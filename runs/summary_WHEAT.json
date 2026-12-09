@@ -1,0 +1,146 @@
+[
+ {
+  "policy": "baseline",
+  "opponent": "original",
+  "games": 32,
+  "wins": 1,
+  "ties": 30,
+  "losses": 1,
+  "win_rate": 0.03125,
+  "mean_margin": 0.0,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": 0.0,
+  "ci95": [
+   0,
+   0
+  ]
+ },
+ {
+  "policy": "wheat_c70",
+  "opponent": "original",
+  "games": 32,
+  "wins": 1,
+  "ties": 0,
+  "losses": 31,
+  "win_rate": 0.03125,
+  "mean_margin": -274.03125,
+  "points_minus_baseline": -0.46875,
+  "margin_minus_baseline": -274.03125,
+  "ci95": [
+   -520.4375,
+   -1.46875
+  ]
+ },
+ {
+  "policy": "wheat_none",
+  "opponent": "original",
+  "games": 32,
+  "wins": 1,
+  "ties": 30,
+  "losses": 1,
+  "win_rate": 0.03125,
+  "mean_margin": 0.0,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "policy": "baseline",
+  "opponent": "dsm",
+  "games": 32,
+  "wins": 0,
+  "ties": 0,
+  "losses": 32,
+  "win_rate": 0.0,
+  "mean_margin": -33608.78125,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": 0.0,
+  "ci95": [
+   0,
+   0
+  ]
+ },
+ {
+  "policy": "wheat_c70",
+  "opponent": "dsm",
+  "games": 32,
+  "wins": 0,
+  "ties": 0,
+  "losses": 32,
+  "win_rate": 0.0,
+  "mean_margin": -32856.4375,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": 752.34375,
+  "ci95": [
+   -4995.375,
+   5666.1875
+  ]
+ },
+ {
+  "policy": "wheat_none",
+  "opponent": "dsm",
+  "games": 32,
+  "wins": 0,
+  "ties": 0,
+  "losses": 32,
+  "win_rate": 0.0,
+  "mean_margin": -32349.8125,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": 1258.96875,
+  "ci95": [
+   -915.53125,
+   3310.1875
+  ]
+ },
+ {
+  "policy": "baseline",
+  "opponent": "farmcore",
+  "games": 32,
+  "wins": 0,
+  "ties": 0,
+  "losses": 32,
+  "win_rate": 0.0,
+  "mean_margin": -28609.1875,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": 0.0,
+  "ci95": [
+   0,
+   0
+  ]
+ },
+ {
+  "policy": "wheat_c70",
+  "opponent": "farmcore",
+  "games": 32,
+  "wins": 0,
+  "ties": 0,
+  "losses": 32,
+  "win_rate": 0.0,
+  "mean_margin": -28609.1875,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "policy": "wheat_none",
+  "opponent": "farmcore",
+  "games": 32,
+  "wins": 0,
+  "ties": 0,
+  "losses": 32,
+  "win_rate": 0.0,
+  "mean_margin": -28609.1875,
+  "points_minus_baseline": 0.0,
+  "margin_minus_baseline": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ]
+ }
+]

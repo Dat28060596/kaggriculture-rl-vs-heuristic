@@ -1,0 +1,4811 @@
+{
+ "learner": {
+  "id": "sa_ddqn_market_2",
+  "kind": "ddqn",
+  "features": "market",
+  "replica": 2,
+  "twin": "ddqn_market_2"
+ },
+ "history": [
+  {
+   "episode": 1,
+   "seed": 86299599,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3226.0,
+   "opponent_bank": 183846.0,
+   "margin": -180620.0,
+   "reward": -61.20666666666666,
+   "choices": [
+    7,
+    10,
+    3,
+    4,
+    6
+   ],
+   "epsilon": 0.98,
+   "mean_loss": null,
+   "seconds": 2.6308925000193994
+  },
+  {
+   "episode": 2,
+   "seed": 1653271442,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3889.0,
+   "opponent_bank": 192814.0,
+   "margin": -188925.0,
+   "reward": -63.974999999999994,
+   "choices": [
+    10,
+    2,
+    4,
+    8,
+    6
+   ],
+   "epsilon": 0.9603999999999999,
+   "mean_loss": null,
+   "seconds": 2.855266600003233
+  },
+  {
+   "episode": 3,
+   "seed": 1229071822,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4602.0,
+   "opponent_bank": 134695.0,
+   "margin": -130093.0,
+   "reward": -44.364333333333335,
+   "choices": [
+    8,
+    3,
+    6,
+    8,
+    5
+   ],
+   "epsilon": 0.9411919999999999,
+   "mean_loss": null,
+   "seconds": 3.4798547999816947
+  },
+  {
+   "episode": 4,
+   "seed": 1736230154,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3638.0,
+   "opponent_bank": 194731.0,
+   "margin": -191093.0,
+   "reward": -64.69766666666666,
+   "choices": [
+    8,
+    4,
+    3,
+    2,
+    13
+   ],
+   "epsilon": 0.9223681599999999,
+   "mean_loss": null,
+   "seconds": 2.9751873000059277
+  },
+  {
+   "episode": 5,
+   "seed": 622798906,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3671.0,
+   "opponent_bank": 186060.0,
+   "margin": -182389.0,
+   "reward": -61.79633333333334,
+   "choices": [
+    7,
+    6,
+    4,
+    6,
+    7
+   ],
+   "epsilon": 0.9039207967999998,
+   "mean_loss": 5.753150774085003,
+   "seconds": 2.5287409000156913
+  },
+  {
+   "episode": 6,
+   "seed": 258235067,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4610.0,
+   "opponent_bank": 156907.0,
+   "margin": -152297.0,
+   "reward": -51.76566666666666,
+   "choices": [
+    6,
+    7,
+    6,
+    5,
+    6
+   ],
+   "epsilon": 0.8858423808639998,
+   "mean_loss": 5.5444157520929975,
+   "seconds": 3.5853150000039022
+  },
+  {
+   "episode": 7,
+   "seed": 1778434507,
+   "opponent": "dsm",
+   "seat": 0,
+   "bank": 4034.0,
+   "opponent_bank": 150680.0,
+   "margin": -146646.0,
+   "reward": -49.882000000000005,
+   "choices": [
+    3,
+    6,
+    7,
+    6,
+    8
+   ],
+   "epsilon": 0.8681255332467198,
+   "mean_loss": 4.165968934694926,
+   "seconds": 101.81021100000362
+  },
+  {
+   "episode": 8,
+   "seed": 113369303,
+   "opponent": "farmcore",
+   "seat": 1,
+   "bank": 4487.0,
+   "opponent_bank": 164907.0,
+   "margin": -160420.0,
+   "reward": -54.47333333333333,
+   "choices": [
+    2,
+    12,
+    4,
+    8,
+    4
+   ],
+   "epsilon": 0.8507630225817854,
+   "mean_loss": 3.5889628012975057,
+   "seconds": 57.761801499989815
+  },
+  {
+   "episode": 9,
+   "seed": 1044504030,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 5176.0,
+   "opponent_bank": 143776.0,
+   "margin": -138600.0,
+   "reward": -47.2,
+   "choices": [
+    7,
+    12,
+    3,
+    5,
+    3
+   ],
+   "epsilon": 0.8337477621301497,
+   "mean_loss": 2.492955279350281,
+   "seconds": 3.3313162999984343
+  },
+  {
+   "episode": 10,
+   "seed": 623078596,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4539.0,
+   "opponent_bank": 178916.0,
+   "margin": -174377.0,
+   "reward": -59.12566666666667,
+   "choices": [
+    4,
+    8,
+    4,
+    3,
+    11
+   ],
+   "epsilon": 0.8170728068875467,
+   "mean_loss": 2.146208310127258,
+   "seconds": 3.0899730999954045
+  },
+  {
+   "episode": 11,
+   "seed": 1427196031,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 2912.0,
+   "opponent_bank": 206588.0,
+   "margin": -203676.0,
+   "reward": -68.892,
+   "choices": [
+    9,
+    4,
+    5,
+    6,
+    6
+   ],
+   "epsilon": 0.8007313507497957,
+   "mean_loss": 2.3268370230992637,
+   "seconds": 2.827504199987743
+  },
+  {
+   "episode": 12,
+   "seed": 692832562,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4265.0,
+   "opponent_bank": 202730.0,
+   "margin": -198465.0,
+   "reward": -67.155,
+   "choices": [
+    8,
+    7,
+    7,
+    4,
+    4
+   ],
+   "epsilon": 0.7847167237347998,
+   "mean_loss": 3.413646181424459,
+   "seconds": 2.532333599985577
+  },
+  {
+   "episode": 13,
+   "seed": 2070850056,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 2935.0,
+   "opponent_bank": 154511.0,
+   "margin": -151576.0,
+   "reward": -51.525333333333336,
+   "choices": [
+    8,
+    5,
+    7,
+    7,
+    3
+   ],
+   "epsilon": 0.7690223892601038,
+   "mean_loss": 2.476211508115133,
+   "seconds": 3.335154300002614
+  },
+  {
+   "episode": 14,
+   "seed": 861478602,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3971.0,
+   "opponent_bank": 154131.0,
+   "margin": -150160.0,
+   "reward": -51.05333333333333,
+   "choices": [
+    8,
+    5,
+    6,
+    7,
+    4
+   ],
+   "epsilon": 0.7536419414749017,
+   "mean_loss": 2.0546398719151813,
+   "seconds": 3.1250610999995843
+  },
+  {
+   "episode": 15,
+   "seed": 1357645807,
+   "opponent": "dsm",
+   "seat": 1,
+   "bank": 4202.0,
+   "opponent_bank": 176776.0,
+   "margin": -172574.0,
+   "reward": -58.52466666666666,
+   "choices": [
+    2,
+    8,
+    7,
+    8,
+    5
+   ],
+   "epsilon": 0.7385691026454037,
+   "mean_loss": 3.5499391754468284,
+   "seconds": 118.16151570001966
+  },
+  {
+   "episode": 16,
+   "seed": 991054948,
+   "opponent": "farmcore",
+   "seat": 0,
+   "bank": 4408.0,
+   "opponent_bank": 184870.0,
+   "margin": -180462.0,
+   "reward": -61.153999999999996,
+   "choices": [
+    5,
+    1,
+    3,
+    19,
+    2
+   ],
+   "epsilon": 0.7237977205924956,
+   "mean_loss": 2.9006290197372437,
+   "seconds": 55.481513500009896
+  },
+  {
+   "episode": 17,
+   "seed": 1503236571,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4332.0,
+   "opponent_bank": 170524.0,
+   "margin": -166192.0,
+   "reward": -56.397333333333336,
+   "choices": [
+    8,
+    1,
+    4,
+    10,
+    7
+   ],
+   "epsilon": 0.7093217661806457,
+   "mean_loss": 2.725434390703837,
+   "seconds": 3.333938499999931
+  },
+  {
+   "episode": 18,
+   "seed": 2069884717,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4787.0,
+   "opponent_bank": 186128.0,
+   "margin": -181341.0,
+   "reward": -61.446999999999996,
+   "choices": [
+    2,
+    3,
+    7,
+    13,
+    5
+   ],
+   "epsilon": 0.6951353308570327,
+   "mean_loss": 3.791831680138906,
+   "seconds": 2.825290600012522
+  },
+  {
+   "episode": 19,
+   "seed": 1636075947,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2763.0,
+   "opponent_bank": 169435.0,
+   "margin": -166672.0,
+   "reward": -56.55733333333333,
+   "choices": [
+    2,
+    6,
+    2,
+    16,
+    4
+   ],
+   "epsilon": 0.6812326242398921,
+   "mean_loss": 4.13639395236969,
+   "seconds": 3.6459765000035986
+  },
+  {
+   "episode": 20,
+   "seed": 466193074,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3813.0,
+   "opponent_bank": 150385.0,
+   "margin": -146572.0,
+   "reward": -49.85733333333333,
+   "choices": [
+    1,
+    4,
+    6,
+    14,
+    5
+   ],
+   "epsilon": 0.6676079717550942,
+   "mean_loss": 4.050914708773295,
+   "seconds": 3.2124371000099927
+  },
+  {
+   "episode": 21,
+   "seed": 1265530463,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2424.0,
+   "opponent_bank": 183902.0,
+   "margin": -181478.0,
+   "reward": -61.49266666666667,
+   "choices": [
+    5,
+    8,
+    5,
+    3,
+    9
+   ],
+   "epsilon": 0.6542558123199923,
+   "mean_loss": 3.875505514939626,
+   "seconds": 2.935875199997099
+  },
+  {
+   "episode": 22,
+   "seed": 665321164,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4452.0,
+   "opponent_bank": 108055.0,
+   "margin": -103603.0,
+   "reward": -35.534333333333336,
+   "choices": [
+    8,
+    7,
+    7,
+    5,
+    3
+   ],
+   "epsilon": 0.6411706960735924,
+   "mean_loss": 6.657888571421306,
+   "seconds": 3.96517860001768
+  },
+  {
+   "episode": 23,
+   "seed": 212861396,
+   "opponent": "dsm",
+   "seat": 0,
+   "bank": 4333.0,
+   "opponent_bank": 232476.0,
+   "margin": -228143.0,
+   "reward": -77.04766666666664,
+   "choices": [
+    2,
+    7,
+    4,
+    14,
+    3
+   ],
+   "epsilon": 0.6283472821521205,
+   "mean_loss": 5.650402228037517,
+   "seconds": 110.5107624999946
+  },
+  {
+   "episode": 24,
+   "seed": 1496904276,
+   "opponent": "farmcore",
+   "seat": 1,
+   "bank": 3714.0,
+   "opponent_bank": 143846.0,
+   "margin": -140132.0,
+   "reward": -47.71066666666667,
+   "choices": [
+    3,
+    6,
+    7,
+    9,
+    5
+   ],
+   "epsilon": 0.6157803365090782,
+   "mean_loss": 5.509931000073751,
+   "seconds": 52.70727210000041
+  },
+  {
+   "episode": 25,
+   "seed": 56579081,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3640.0,
+   "opponent_bank": 167792.0,
+   "margin": -164152.0,
+   "reward": -55.71733333333334,
+   "choices": [
+    5,
+    4,
+    3,
+    14,
+    4
+   ],
+   "epsilon": 0.6034647297788965,
+   "mean_loss": 7.567766825358073,
+   "seconds": 4.246424000011757
+  },
+  {
+   "episode": 26,
+   "seed": 148676291,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3750.0,
+   "opponent_bank": 143399.0,
+   "margin": -139649.0,
+   "reward": -47.54966666666667,
+   "choices": [
+    2,
+    2,
+    9,
+    11,
+    6
+   ],
+   "epsilon": 0.5913954351833186,
+   "mean_loss": 7.749129676818848,
+   "seconds": 4.540485000004992
+  },
+  {
+   "episode": 27,
+   "seed": 1140662135,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4611.0,
+   "opponent_bank": 196344.0,
+   "margin": -191733.0,
+   "reward": -64.91099999999999,
+   "choices": [
+    4,
+    5,
+    6,
+    11,
+    4
+   ],
+   "epsilon": 0.5795675264796523,
+   "mean_loss": 7.289861671129862,
+   "seconds": 2.5620916000043508
+  },
+  {
+   "episode": 28,
+   "seed": 919200371,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3668.0,
+   "opponent_bank": 151527.0,
+   "margin": -147859.0,
+   "reward": -50.28633333333334,
+   "choices": [
+    4,
+    3,
+    5,
+    15,
+    3
+   ],
+   "epsilon": 0.5679761759500592,
+   "mean_loss": 8.725528724988301,
+   "seconds": 2.807963600003859
+  },
+  {
+   "episode": 29,
+   "seed": 212731888,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4742.0,
+   "opponent_bank": 152689.0,
+   "margin": -147947.0,
+   "reward": -50.31566666666667,
+   "choices": [
+    2,
+    6,
+    9,
+    9,
+    4
+   ],
+   "epsilon": 0.5566166524310581,
+   "mean_loss": 9.718319876988728,
+   "seconds": 3.811650899995584
+  },
+  {
+   "episode": 30,
+   "seed": 997864632,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3665.0,
+   "opponent_bank": 200938.0,
+   "margin": -197273.0,
+   "reward": -66.75766666666667,
+   "choices": [
+    4,
+    2,
+    7,
+    11,
+    6
+   ],
+   "epsilon": 0.5454843193824369,
+   "mean_loss": 9.814607493082683,
+   "seconds": 2.4341499999864027
+  },
+  {
+   "episode": 31,
+   "seed": 235671307,
+   "opponent": "dsm",
+   "seat": 1,
+   "bank": 4315.0,
+   "opponent_bank": 224628.0,
+   "margin": -220313.0,
+   "reward": -74.43766666666667,
+   "choices": [
+    3,
+    4,
+    4,
+    16,
+    3
+   ],
+   "epsilon": 0.5345746329947881,
+   "mean_loss": 9.34482126235962,
+   "seconds": 118.77782139999908
+  },
+  {
+   "episode": 32,
+   "seed": 1658360901,
+   "opponent": "farmcore",
+   "seat": 0,
+   "bank": 1476.0,
+   "opponent_bank": 160012.0,
+   "margin": -158536.0,
+   "reward": -53.84533333333333,
+   "choices": [
+    5,
+    2,
+    0,
+    21,
+    2
+   ],
+   "epsilon": 0.5238831403348924,
+   "mean_loss": 12.17546976407369,
+   "seconds": 59.2012526000035
+  },
+  {
+   "episode": 33,
+   "seed": 1916361220,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4649.0,
+   "opponent_bank": 110500.0,
+   "margin": -105851.0,
+   "reward": -36.28366666666667,
+   "choices": [
+    3,
+    0,
+    6,
+    17,
+    4
+   ],
+   "epsilon": 0.5134054775281945,
+   "mean_loss": 11.454473654429117,
+   "seconds": 4.324397099990165
+  },
+  {
+   "episode": 34,
+   "seed": 782390848,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4221.0,
+   "opponent_bank": 188059.0,
+   "margin": -183838.0,
+   "reward": -62.27933333333334,
+   "choices": [
+    6,
+    2,
+    9,
+    10,
+    3
+   ],
+   "epsilon": 0.5031373679776306,
+   "mean_loss": 12.655924971898397,
+   "seconds": 2.57758240000112
+  },
+  {
+   "episode": 35,
+   "seed": 1361631505,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4451.0,
+   "opponent_bank": 185453.0,
+   "margin": -181002.0,
+   "reward": -61.333999999999996,
+   "choices": [
+    6,
+    4,
+    10,
+    6,
+    4
+   ],
+   "epsilon": 0.493074620618078,
+   "mean_loss": 12.54530766805013,
+   "seconds": 3.478562400006922
+  },
+  {
+   "episode": 36,
+   "seed": 1250522067,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4126.0,
+   "opponent_bank": 150821.0,
+   "margin": -146695.0,
+   "reward": -49.89833333333333,
+   "choices": [
+    4,
+    6,
+    4,
+    16,
+    0
+   ],
+   "epsilon": 0.48321312820571644,
+   "mean_loss": 12.440815385182699,
+   "seconds": 3.4287992999888957
+  },
+  {
+   "episode": 37,
+   "seed": 1367806609,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4791.0,
+   "opponent_bank": 196276.0,
+   "margin": -191485.0,
+   "reward": -64.82833333333333,
+   "choices": [
+    2,
+    1,
+    6,
+    20,
+    1
+   ],
+   "epsilon": 0.4735488656416021,
+   "mean_loss": 13.831719732284546,
+   "seconds": 2.769409100001212
+  },
+  {
+   "episode": 38,
+   "seed": 361734844,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4392.0,
+   "opponent_bank": 133544.0,
+   "margin": -129152.0,
+   "reward": -44.05066666666667,
+   "choices": [
+    3,
+    0,
+    6,
+    15,
+    6
+   ],
+   "epsilon": 0.46407788832877006,
+   "mean_loss": 14.129109374682109,
+   "seconds": 3.0189989999926183
+  },
+  {
+   "episode": 39,
+   "seed": 579377030,
+   "opponent": "dsm",
+   "seat": 0,
+   "bank": 4417.0,
+   "opponent_bank": 196586.0,
+   "margin": -192169.0,
+   "reward": -65.05633333333333,
+   "choices": [
+    6,
+    1,
+    4,
+    13,
+    6
+   ],
+   "epsilon": 0.45479633056219465,
+   "mean_loss": 14.903124952316285,
+   "seconds": 109.88986429999932
+  },
+  {
+   "episode": 40,
+   "seed": 1412471379,
+   "opponent": "farmcore",
+   "seat": 1,
+   "bank": 3638.0,
+   "opponent_bank": 173634.0,
+   "margin": -169996.0,
+   "reward": -57.665333333333336,
+   "choices": [
+    1,
+    6,
+    9,
+    10,
+    4
+   ],
+   "epsilon": 0.44570040395095073,
+   "mean_loss": 17.622384881973268,
+   "seconds": 52.929548599990085
+  },
+  {
+   "episode": 41,
+   "seed": 24286976,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4397.0,
+   "opponent_bank": 214178.0,
+   "margin": -209781.0,
+   "reward": -70.927,
+   "choices": [
+    2,
+    4,
+    5,
+    16,
+    3
+   ],
+   "epsilon": 0.4367863958719317,
+   "mean_loss": 15.058802219231923,
+   "seconds": 2.509918199997628
+  },
+  {
+   "episode": 42,
+   "seed": 730417350,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3926.0,
+   "opponent_bank": 187986.0,
+   "margin": -184060.0,
+   "reward": -62.35333333333334,
+   "choices": [
+    1,
+    1,
+    6,
+    14,
+    8
+   ],
+   "epsilon": 0.42805066795449304,
+   "mean_loss": 20.379436532656353,
+   "seconds": 2.444139700004598
+  },
+  {
+   "episode": 43,
+   "seed": 1296537055,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4105.0,
+   "opponent_bank": 204853.0,
+   "margin": -200748.0,
+   "reward": -67.916,
+   "choices": [
+    2,
+    1,
+    7,
+    12,
+    8
+   ],
+   "epsilon": 0.41948965459540316,
+   "mean_loss": 19.553690036137898,
+   "seconds": 2.7117938000010327
+  },
+  {
+   "episode": 44,
+   "seed": 567388313,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3662.0,
+   "opponent_bank": 196173.0,
+   "margin": -192511.0,
+   "reward": -65.17033333333335,
+   "choices": [
+    2,
+    5,
+    2,
+    18,
+    3
+   ],
+   "epsilon": 0.4110998615034951,
+   "mean_loss": 22.506889867782593,
+   "seconds": 2.8374004999932367
+  },
+  {
+   "episode": 45,
+   "seed": 1642685161,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3449.0,
+   "opponent_bank": 173509.0,
+   "margin": -170060.0,
+   "reward": -57.68666666666667,
+   "choices": [
+    0,
+    5,
+    8,
+    11,
+    6
+   ],
+   "epsilon": 0.4028778642734252,
+   "mean_loss": 16.37811985015869,
+   "seconds": 2.8253515000105835
+  },
+  {
+   "episode": 46,
+   "seed": 945123742,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2144.0,
+   "opponent_bank": 187467.0,
+   "margin": -185323.0,
+   "reward": -62.77433333333333,
+   "choices": [
+    0,
+    1,
+    3,
+    6,
+    20
+   ],
+   "epsilon": 0.39482030698795667,
+   "mean_loss": 19.98284657796224,
+   "seconds": 3.2882771999866236
+  },
+  {
+   "episode": 47,
+   "seed": 923617637,
+   "opponent": "dsm",
+   "seat": 1,
+   "bank": 4091.0,
+   "opponent_bank": 159061.0,
+   "margin": -154970.0,
+   "reward": -52.65666666666665,
+   "choices": [
+    1,
+    1,
+    3,
+    19,
+    6
+   ],
+   "epsilon": 0.38692390084819756,
+   "mean_loss": 21.343098211288453,
+   "seconds": 111.25754089999828
+  },
+  {
+   "episode": 48,
+   "seed": 161197790,
+   "opponent": "farmcore",
+   "seat": 0,
+   "bank": 4499.0,
+   "opponent_bank": 149305.0,
+   "margin": -144806.0,
+   "reward": -49.268666666666675,
+   "choices": [
+    3,
+    5,
+    3,
+    11,
+    8
+   ],
+   "epsilon": 0.3791854228312336,
+   "mean_loss": 21.77730795542399,
+   "seconds": 55.74651980001363
+  },
+  {
+   "episode": 49,
+   "seed": 2123197521,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4224.0,
+   "opponent_bank": 194627.0,
+   "margin": -190403.0,
+   "reward": -64.46766666666666,
+   "choices": [
+    0,
+    2,
+    9,
+    9,
+    10
+   ],
+   "epsilon": 0.37160171437460887,
+   "mean_loss": 25.282195822397867,
+   "seconds": 3.33718420000514
+  },
+  {
+   "episode": 50,
+   "seed": 487768686,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 1920.0,
+   "opponent_bank": 154805.0,
+   "margin": -152885.0,
+   "reward": -51.96166666666667,
+   "choices": [
+    2,
+    1,
+    1,
+    22,
+    4
+   ],
+   "epsilon": 0.3641696800871167,
+   "mean_loss": 24.150783920288085,
+   "seconds": 3.3663602999877185
+  },
+  {
+   "episode": 51,
+   "seed": 1967650334,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2818.0,
+   "opponent_bank": 135904.0,
+   "margin": -133086.0,
+   "reward": -45.36200000000001,
+   "choices": [
+    0,
+    4,
+    2,
+    22,
+    2
+   ],
+   "epsilon": 0.35688628648537435,
+   "mean_loss": 21.874418608347575,
+   "seconds": 4.551140800002031
+  },
+  {
+   "episode": 52,
+   "seed": 1835382886,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 5028.0,
+   "opponent_bank": 203909.0,
+   "margin": -198881.0,
+   "reward": -67.29366666666665,
+   "choices": [
+    1,
+    1,
+    7,
+    17,
+    4
+   ],
+   "epsilon": 0.34974856075566685,
+   "mean_loss": 22.134625466664634,
+   "seconds": 2.7817826999817044
+  },
+  {
+   "episode": 53,
+   "seed": 457436589,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3857.0,
+   "opponent_bank": 177801.0,
+   "margin": -173944.0,
+   "reward": -58.98133333333333,
+   "choices": [
+    1,
+    7,
+    8,
+    10,
+    4
+   ],
+   "epsilon": 0.3427535895405535,
+   "mean_loss": 27.522875038782754,
+   "seconds": 3.2922515000100248
+  },
+  {
+   "episode": 54,
+   "seed": 766439418,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 2743.0,
+   "opponent_bank": 183243.0,
+   "margin": -180500.0,
+   "reward": -61.16666666666666,
+   "choices": [
+    4,
+    2,
+    2,
+    6,
+    16
+   ],
+   "epsilon": 0.33589851774974244,
+   "mean_loss": 20.720794248580933,
+   "seconds": 2.883044600021094
+  },
+  {
+   "episode": 55,
+   "seed": 2026072771,
+   "opponent": "dsm",
+   "seat": 0,
+   "bank": 4271.0,
+   "opponent_bank": 204614.0,
+   "margin": -200343.0,
+   "reward": -67.781,
+   "choices": [
+    3,
+    7,
+    7,
+    5,
+    8
+   ],
+   "epsilon": 0.3291805473947476,
+   "mean_loss": 23.13619613647461,
+   "seconds": 116.02111729999888
+  },
+  {
+   "episode": 56,
+   "seed": 314703866,
+   "opponent": "farmcore",
+   "seat": 1,
+   "bank": 3519.0,
+   "opponent_bank": 184246.0,
+   "margin": -180727.0,
+   "reward": -61.24233333333333,
+   "choices": [
+    3,
+    1,
+    7,
+    11,
+    8
+   ],
+   "epsilon": 0.32259693644685267,
+   "mean_loss": 25.505979426701863,
+   "seconds": 46.35506109998096
+  },
+  {
+   "episode": 57,
+   "seed": 680250576,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3453.0,
+   "opponent_bank": 196091.0,
+   "margin": -192638.0,
+   "reward": -65.21266666666666,
+   "choices": [
+    1,
+    2,
+    2,
+    14,
+    11
+   ],
+   "epsilon": 0.3161449977179156,
+   "mean_loss": 22.733041286468506,
+   "seconds": 2.510975099983625
+  },
+  {
+   "episode": 58,
+   "seed": 1322131386,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3866.0,
+   "opponent_bank": 196161.0,
+   "margin": -192295.0,
+   "reward": -65.09833333333333,
+   "choices": [
+    1,
+    4,
+    10,
+    8,
+    7
+   ],
+   "epsilon": 0.3098220977635573,
+   "mean_loss": 24.12457865079244,
+   "seconds": 2.19206440000562
+  },
+  {
+   "episode": 59,
+   "seed": 676502655,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3675.0,
+   "opponent_bank": 156717.0,
+   "margin": -153042.0,
+   "reward": -52.014,
+   "choices": [
+    2,
+    3,
+    5,
+    12,
+    8
+   ],
+   "epsilon": 0.30362565580828615,
+   "mean_loss": 26.396747557322183,
+   "seconds": 3.0774978999979794
+  },
+  {
+   "episode": 60,
+   "seed": 333791246,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4174.0,
+   "opponent_bank": 201460.0,
+   "margin": -197286.0,
+   "reward": -66.762,
+   "choices": [
+    2,
+    8,
+    9,
+    9,
+    2
+   ],
+   "epsilon": 0.2975531426921204,
+   "mean_loss": 26.19823840459188,
+   "seconds": 2.004386999993585
+  },
+  {
+   "episode": 61,
+   "seed": 131992117,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 5518.0,
+   "opponent_bank": 175184.0,
+   "margin": -169666.0,
+   "reward": -57.55533333333334,
+   "choices": [
+    2,
+    0,
+    2,
+    25,
+    1
+   ],
+   "epsilon": 0.291602079838278,
+   "mean_loss": 25.020051248868306,
+   "seconds": 3.084903500013752
+  },
+  {
+   "episode": 62,
+   "seed": 1948161195,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4526.0,
+   "opponent_bank": 124539.0,
+   "margin": -120013.0,
+   "reward": -41.004333333333335,
+   "choices": [
+    0,
+    5,
+    5,
+    17,
+    3
+   ],
+   "epsilon": 0.2857700382415124,
+   "mean_loss": 28.47289433479309,
+   "seconds": 2.5608207999903243
+  },
+  {
+   "episode": 63,
+   "seed": 1305002180,
+   "opponent": "dsm",
+   "seat": 1,
+   "bank": 3166.0,
+   "opponent_bank": 221552.0,
+   "margin": -218386.0,
+   "reward": -73.79533333333335,
+   "choices": [
+    1,
+    1,
+    8,
+    7,
+    13
+   ],
+   "epsilon": 0.2800546374766822,
+   "mean_loss": 24.266919136047363,
+   "seconds": 89.50525200000266
+  },
+  {
+   "episode": 64,
+   "seed": 26221151,
+   "opponent": "farmcore",
+   "seat": 0,
+   "bank": 3406.0,
+   "opponent_bank": 178771.0,
+   "margin": -175365.0,
+   "reward": -59.455,
+   "choices": [
+    1,
+    2,
+    3,
+    9,
+    15
+   ],
+   "epsilon": 0.27445354472714856,
+   "mean_loss": 26.33397169113159,
+   "seconds": 46.68651050000335
+  },
+  {
+   "episode": 65,
+   "seed": 1629616801,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4552.0,
+   "opponent_bank": 162590.0,
+   "margin": -158038.0,
+   "reward": -53.67933333333334,
+   "choices": [
+    3,
+    3,
+    4,
+    9,
+    11
+   ],
+   "epsilon": 0.2689644738326056,
+   "mean_loss": 25.505561113357544,
+   "seconds": 2.4569664000009652
+  },
+  {
+   "episode": 66,
+   "seed": 615248158,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3956.0,
+   "opponent_bank": 166565.0,
+   "margin": -162609.0,
+   "reward": -55.202999999999996,
+   "choices": [
+    1,
+    8,
+    8,
+    6,
+    7
+   ],
+   "epsilon": 0.26358518435595346,
+   "mean_loss": 26.43849643866221,
+   "seconds": 2.5647980999783613
+  },
+  {
+   "episode": 67,
+   "seed": 262423364,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4696.0,
+   "opponent_bank": 161974.0,
+   "margin": -157278.0,
+   "reward": -53.425999999999995,
+   "choices": [
+    2,
+    3,
+    6,
+    14,
+    5
+   ],
+   "epsilon": 0.25831348066883436,
+   "mean_loss": 26.612328624725343,
+   "seconds": 2.4553263999987394
+  },
+  {
+   "episode": 68,
+   "seed": 745380286,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4881.0,
+   "opponent_bank": 205217.0,
+   "margin": -200336.0,
+   "reward": -67.77866666666667,
+   "choices": [
+    2,
+    0,
+    9,
+    16,
+    3
+   ],
+   "epsilon": 0.2531472110554577,
+   "mean_loss": 28.923500617345173,
+   "seconds": 2.1657141000032425
+  },
+  {
+   "episode": 69,
+   "seed": 1226369920,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3921.0,
+   "opponent_bank": 197816.0,
+   "margin": -193895.0,
+   "reward": -65.63166666666667,
+   "choices": [
+    2,
+    6,
+    9,
+    10,
+    3
+   ],
+   "epsilon": 0.24808426683434853,
+   "mean_loss": 27.470116090774535,
+   "seconds": 2.9186200999829452
+  },
+  {
+   "episode": 70,
+   "seed": 1754152024,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4221.0,
+   "opponent_bank": 175785.0,
+   "margin": -171564.0,
+   "reward": -58.187999999999995,
+   "choices": [
+    1,
+    13,
+    10,
+    5,
+    1
+   ],
+   "epsilon": 0.24312258149766156,
+   "mean_loss": 30.315837367375693,
+   "seconds": 2.4839648000197485
+  },
+  {
+   "episode": 71,
+   "seed": 281259539,
+   "opponent": "dsm",
+   "seat": 0,
+   "bank": 3558.0,
+   "opponent_bank": 207567.0,
+   "margin": -204009.0,
+   "reward": -69.003,
+   "choices": [
+    1,
+    12,
+    7,
+    8,
+    2
+   ],
+   "epsilon": 0.2382601298677083,
+   "mean_loss": 29.483198968569436,
+   "seconds": 97.49602649998269
+  },
+  {
+   "episode": 72,
+   "seed": 1278991727,
+   "opponent": "farmcore",
+   "seat": 1,
+   "bank": 2440.0,
+   "opponent_bank": 165835.0,
+   "margin": -163395.0,
+   "reward": -55.46499999999999,
+   "choices": [
+    3,
+    3,
+    0,
+    5,
+    19
+   ],
+   "epsilon": 0.23349492727035415,
+   "mean_loss": 33.36227490107218,
+   "seconds": 45.218741599994246
+  },
+  {
+   "episode": 73,
+   "seed": 1715480545,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4167.0,
+   "opponent_bank": 215589.0,
+   "margin": -211422.0,
+   "reward": -71.474,
+   "choices": [
+    2,
+    11,
+    7,
+    8,
+    2
+   ],
+   "epsilon": 0.22882502872494706,
+   "mean_loss": 26.99825658003489,
+   "seconds": 2.057839100016281
+  },
+  {
+   "episode": 74,
+   "seed": 1409962620,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3571.0,
+   "opponent_bank": 202713.0,
+   "margin": -199142.0,
+   "reward": -67.38066666666667,
+   "choices": [
+    0,
+    3,
+    9,
+    15,
+    3
+   ],
+   "epsilon": 0.22424852815044813,
+   "mean_loss": 31.30854674975077,
+   "seconds": 2.224281200004043
+  },
+  {
+   "episode": 75,
+   "seed": 410354819,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3936.0,
+   "opponent_bank": 177782.0,
+   "margin": -173846.0,
+   "reward": -58.94866666666667,
+   "choices": [
+    0,
+    7,
+    9,
+    7,
+    7
+   ],
+   "epsilon": 0.21976355758743915,
+   "mean_loss": 27.344921668370564,
+   "seconds": 2.0607578000053763
+  },
+  {
+   "episode": 76,
+   "seed": 53470199,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2820.0,
+   "opponent_bank": 159141.0,
+   "margin": -156321.0,
+   "reward": -53.10699999999999,
+   "choices": [
+    1,
+    11,
+    3,
+    12,
+    3
+   ],
+   "epsilon": 0.21536828643569036,
+   "mean_loss": 27.296740945180257,
+   "seconds": 2.9903548999864142
+  },
+  {
+   "episode": 77,
+   "seed": 1473729667,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4348.0,
+   "opponent_bank": 205111.0,
+   "margin": -200763.0,
+   "reward": -67.92099999999999,
+   "choices": [
+    3,
+    14,
+    4,
+    9,
+    0
+   ],
+   "epsilon": 0.21106092070697655,
+   "mean_loss": 27.955485741297405,
+   "seconds": 2.8715064999996684
+  },
+  {
+   "episode": 78,
+   "seed": 623629142,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4565.0,
+   "opponent_bank": 194932.0,
+   "margin": -190367.0,
+   "reward": -64.45566666666667,
+   "choices": [
+    1,
+    15,
+    7,
+    3,
+    4
+   ],
+   "epsilon": 0.20683970229283702,
+   "mean_loss": 26.350592867533365,
+   "seconds": 2.5546518999908585
+  },
+  {
+   "episode": 79,
+   "seed": 1891703483,
+   "opponent": "dsm",
+   "seat": 1,
+   "bank": 4425.0,
+   "opponent_bank": 190127.0,
+   "margin": -185702.0,
+   "reward": -62.90066666666667,
+   "choices": [
+    1,
+    17,
+    1,
+    5,
+    6
+   ],
+   "epsilon": 0.20270290824698028,
+   "mean_loss": 31.3369810740153,
+   "seconds": 86.83944900002098
+  },
+  {
+   "episode": 80,
+   "seed": 571578188,
+   "opponent": "farmcore",
+   "seat": 0,
+   "bank": 4359.0,
+   "opponent_bank": 173357.0,
+   "margin": -168998.0,
+   "reward": -57.33266666666667,
+   "choices": [
+    0,
+    23,
+    3,
+    4,
+    0
+   ],
+   "epsilon": 0.19864885008204067,
+   "mean_loss": 30.018812584877015,
+   "seconds": 45.31508669999312
+  },
+  {
+   "episode": 81,
+   "seed": 449997649,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4267.0,
+   "opponent_bank": 180912.0,
+   "margin": -176645.0,
+   "reward": -59.88166666666667,
+   "choices": [
+    1,
+    13,
+    6,
+    7,
+    3
+   ],
+   "epsilon": 0.19467587308039985,
+   "mean_loss": 29.908831803003945,
+   "seconds": 2.805857500003185
+  },
+  {
+   "episode": 82,
+   "seed": 1798420839,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4203.0,
+   "opponent_bank": 191993.0,
+   "margin": -187790.0,
+   "reward": -63.596666666666664,
+   "choices": [
+    1,
+    11,
+    7,
+    10,
+    1
+   ],
+   "epsilon": 0.19078235561879187,
+   "mean_loss": 30.40974612236023,
+   "seconds": 2.289903199998662
+  },
+  {
+   "episode": 83,
+   "seed": 2087794033,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3993.0,
+   "opponent_bank": 134561.0,
+   "margin": -130568.0,
+   "reward": -44.52266666666666,
+   "choices": [
+    3,
+    8,
+    7,
+    9,
+    3
+   ],
+   "epsilon": 0.18696670850641603,
+   "mean_loss": 34.17189803123474,
+   "seconds": 3.1108199000009336
+  },
+  {
+   "episode": 84,
+   "seed": 1813490634,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 2479.0,
+   "opponent_bank": 172016.0,
+   "margin": -169537.0,
+   "reward": -57.51233333333332,
+   "choices": [
+    1,
+    2,
+    5,
+    10,
+    12
+   ],
+   "epsilon": 0.18322737433628772,
+   "mean_loss": 30.50100852648417,
+   "seconds": 2.8896915999939665
+  },
+  {
+   "episode": 85,
+   "seed": 973620536,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3861.0,
+   "opponent_bank": 185310.0,
+   "margin": -181449.0,
+   "reward": -61.483,
+   "choices": [
+    0,
+    0,
+    4,
+    9,
+    17
+   ],
+   "epsilon": 0.17956282684956196,
+   "mean_loss": 26.992945917447408,
+   "seconds": 2.1486570999841206
+  },
+  {
+   "episode": 86,
+   "seed": 1107460339,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3973.0,
+   "opponent_bank": 173223.0,
+   "margin": -169250.0,
+   "reward": -57.416666666666664,
+   "choices": [
+    1,
+    8,
+    7,
+    12,
+    2
+   ],
+   "epsilon": 0.1759715703125707,
+   "mean_loss": 25.640805570284524,
+   "seconds": 2.8654280999908224
+  },
+  {
+   "episode": 87,
+   "seed": 926402254,
+   "opponent": "dsm",
+   "seat": 0,
+   "bank": 3886.0,
+   "opponent_bank": 213760.0,
+   "margin": -209874.0,
+   "reward": -70.958,
+   "choices": [
+    1,
+    8,
+    8,
+    10,
+    3
+   ],
+   "epsilon": 0.1724521389063193,
+   "mean_loss": 28.588554207483927,
+   "seconds": 98.54874090000521
+  },
+  {
+   "episode": 88,
+   "seed": 1166278555,
+   "opponent": "farmcore",
+   "seat": 1,
+   "bank": 3742.0,
+   "opponent_bank": 162486.0,
+   "margin": -158744.0,
+   "reward": -53.91466666666667,
+   "choices": [
+    0,
+    3,
+    7,
+    11,
+    9
+   ],
+   "epsilon": 0.16900309612819292,
+   "mean_loss": 31.33071214358012,
+   "seconds": 45.07421550000436
+  },
+  {
+   "episode": 89,
+   "seed": 2011357624,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3619.0,
+   "opponent_bank": 146483.0,
+   "margin": -142864.0,
+   "reward": -48.621333333333325,
+   "choices": [
+    1,
+    0,
+    2,
+    7,
+    20
+   ],
+   "epsilon": 0.16562303420562907,
+   "mean_loss": 25.264016803105672,
+   "seconds": 2.617709600017406
+  },
+  {
+   "episode": 90,
+   "seed": 1878121963,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4065.0,
+   "opponent_bank": 116984.0,
+   "margin": -112919.0,
+   "reward": -38.63966666666667,
+   "choices": [
+    1,
+    0,
+    3,
+    10,
+    16
+   ],
+   "epsilon": 0.16231057352151648,
+   "mean_loss": 27.10631276766459,
+   "seconds": 3.294039000000339
+  },
+  {
+   "episode": 91,
+   "seed": 191166212,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 5029.0,
+   "opponent_bank": 179827.0,
+   "margin": -174798.0,
+   "reward": -59.266,
+   "choices": [
+    2,
+    1,
+    12,
+    6,
+    9
+   ],
+   "epsilon": 0.15906436205108615,
+   "mean_loss": 25.212556942303976,
+   "seconds": 2.056439000007231
+  },
+  {
+   "episode": 92,
+   "seed": 1350497481,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4023.0,
+   "opponent_bank": 147603.0,
+   "margin": -143580.0,
+   "reward": -48.86,
+   "choices": [
+    1,
+    4,
+    8,
+    8,
+    9
+   ],
+   "epsilon": 0.15588307481006441,
+   "mean_loss": 25.640144777297973,
+   "seconds": 2.5499419000116177
+  },
+  {
+   "episode": 93,
+   "seed": 1078802979,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3655.0,
+   "opponent_bank": 130389.0,
+   "margin": -126734.0,
+   "reward": -43.24466666666667,
+   "choices": [
+    0,
+    5,
+    8,
+    11,
+    6
+   ],
+   "epsilon": 0.15276541331386312,
+   "mean_loss": 21.644753428300223,
+   "seconds": 3.0244284000073094
+  },
+  {
+   "episode": 94,
+   "seed": 1556549960,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2974.0,
+   "opponent_bank": 154847.0,
+   "margin": -151873.0,
+   "reward": -51.62433333333333,
+   "choices": [
+    2,
+    2,
+    4,
+    10,
+    12
+   ],
+   "epsilon": 0.14971010504758586,
+   "mean_loss": 29.485621563593547,
+   "seconds": 1.9496537999948487
+  },
+  {
+   "episode": 95,
+   "seed": 1903802009,
+   "opponent": "dsm",
+   "seat": 1,
+   "bank": 4019.0,
+   "opponent_bank": 215684.0,
+   "margin": -211665.0,
+   "reward": -71.555,
+   "choices": [
+    3,
+    1,
+    5,
+    10,
+    11
+   ],
+   "epsilon": 0.14671590294663414,
+   "mean_loss": 27.810513257980347,
+   "seconds": 93.96155720000388
+  },
+  {
+   "episode": 96,
+   "seed": 232437637,
+   "opponent": "farmcore",
+   "seat": 0,
+   "bank": 4152.0,
+   "opponent_bank": 162065.0,
+   "margin": -157913.0,
+   "reward": -53.63766666666667,
+   "choices": [
+    1,
+    1,
+    9,
+    9,
+    10
+   ],
+   "epsilon": 0.14378158488770146,
+   "mean_loss": 29.25622896353404,
+   "seconds": 42.99400519998744
+  },
+  {
+   "episode": 97,
+   "seed": 483332864,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3406.0,
+   "opponent_bank": 132933.0,
+   "margin": -129527.0,
+   "reward": -44.17566666666668,
+   "choices": [
+    4,
+    1,
+    4,
+    8,
+    13
+   ],
+   "epsilon": 0.14090595318994742,
+   "mean_loss": 28.2885835647583,
+   "seconds": 2.75647530000424
+  },
+  {
+   "episode": 98,
+   "seed": 2145580888,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3631.0,
+   "opponent_bank": 199882.0,
+   "margin": -196251.0,
+   "reward": -66.41699999999999,
+   "choices": [
+    6,
+    5,
+    9,
+    3,
+    7
+   ],
+   "epsilon": 0.13808783412614847,
+   "mean_loss": 25.093127115567526,
+   "seconds": 2.1799100000062026
+  },
+  {
+   "episode": 99,
+   "seed": 942482830,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3353.0,
+   "opponent_bank": 117411.0,
+   "margin": -114058.0,
+   "reward": -39.01933333333333,
+   "choices": [
+    11,
+    2,
+    3,
+    12,
+    2
+   ],
+   "epsilon": 0.13532607744362551,
+   "mean_loss": 23.337334179878233,
+   "seconds": 2.109439099993324
+  },
+  {
+   "episode": 100,
+   "seed": 486603047,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3208.0,
+   "opponent_bank": 207072.0,
+   "margin": -203864.0,
+   "reward": -68.95466666666667,
+   "choices": [
+    0,
+    7,
+    6,
+    9,
+    8
+   ],
+   "epsilon": 0.132619555894753,
+   "mean_loss": 23.656899865468343,
+   "seconds": 2.3786893999786116
+  },
+  {
+   "episode": 101,
+   "seed": 1322464079,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3593.0,
+   "opponent_bank": 190410.0,
+   "margin": -186817.0,
+   "reward": -63.272333333333336,
+   "choices": [
+    1,
+    0,
+    2,
+    8,
+    19
+   ],
+   "epsilon": 0.12996716477685794,
+   "mean_loss": 24.275549554824828,
+   "seconds": 1.9820737999980338
+  },
+  {
+   "episode": 102,
+   "seed": 1499609898,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3628.0,
+   "opponent_bank": 194973.0,
+   "margin": -191345.0,
+   "reward": -64.78166666666667,
+   "choices": [
+    0,
+    0,
+    2,
+    8,
+    20
+   ],
+   "epsilon": 0.12736782148132078,
+   "mean_loss": 24.92473963101705,
+   "seconds": 1.8386899000033736
+  },
+  {
+   "episode": 103,
+   "seed": 1498979243,
+   "opponent": "dsm",
+   "seat": 0,
+   "bank": 3666.0,
+   "opponent_bank": 205422.0,
+   "margin": -201756.0,
+   "reward": -68.252,
+   "choices": [
+    0,
+    1,
+    5,
+    11,
+    13
+   ],
+   "epsilon": 0.12482046505169436,
+   "mean_loss": 24.371388665835063,
+   "seconds": 97.50977799997781
+  },
+  {
+   "episode": 104,
+   "seed": 1542157213,
+   "opponent": "farmcore",
+   "seat": 1,
+   "bank": 3616.0,
+   "opponent_bank": 160940.0,
+   "margin": -157324.0,
+   "reward": -53.441333333333326,
+   "choices": [
+    1,
+    2,
+    6,
+    9,
+    12
+   ],
+   "epsilon": 0.12232405575066048,
+   "mean_loss": 24.86921645005544,
+   "seconds": 42.53417129997979
+  },
+  {
+   "episode": 105,
+   "seed": 2040901924,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4140.0,
+   "opponent_bank": 156268.0,
+   "margin": -152128.0,
+   "reward": -51.70933333333333,
+   "choices": [
+    0,
+    0,
+    1,
+    8,
+    21
+   ],
+   "epsilon": 0.11987757463564727,
+   "mean_loss": 24.02716801961263,
+   "seconds": 2.4168403999938164
+  },
+  {
+   "episode": 106,
+   "seed": 2139383204,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 1521.0,
+   "opponent_bank": 188681.0,
+   "margin": -187160.0,
+   "reward": -63.38666666666667,
+   "choices": [
+    1,
+    1,
+    1,
+    5,
+    22
+   ],
+   "epsilon": 0.11748002314293432,
+   "mean_loss": 22.657868321736654,
+   "seconds": 2.2440501999808475
+  },
+  {
+   "episode": 107,
+   "seed": 270620161,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 713.0,
+   "opponent_bank": 186774.0,
+   "margin": -186061.0,
+   "reward": -63.02033333333333,
+   "choices": [
+    4,
+    10,
+    0,
+    6,
+    10
+   ],
+   "epsilon": 0.11513042268007563,
+   "mean_loss": 19.391519633928933,
+   "seconds": 2.2287160999840125
+  },
+  {
+   "episode": 108,
+   "seed": 430089158,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3887.0,
+   "opponent_bank": 176522.0,
+   "margin": -172635.0,
+   "reward": -58.545,
+   "choices": [
+    0,
+    4,
+    6,
+    10,
+    10
+   ],
+   "epsilon": 0.11282781422647412,
+   "mean_loss": 22.70706755320231,
+   "seconds": 2.383102699997835
+  },
+  {
+   "episode": 109,
+   "seed": 401316721,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3901.0,
+   "opponent_bank": 185712.0,
+   "margin": -181811.0,
+   "reward": -61.60366666666667,
+   "choices": [
+    5,
+    1,
+    2,
+    18,
+    4
+   ],
+   "epsilon": 0.11057125794194463,
+   "mean_loss": 21.308712776501974,
+   "seconds": 2.6500411000160966
+  },
+  {
+   "episode": 110,
+   "seed": 1069769803,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4426.0,
+   "opponent_bank": 126916.0,
+   "margin": -122490.0,
+   "reward": -41.830000000000005,
+   "choices": [
+    0,
+    0,
+    4,
+    15,
+    11
+   ],
+   "epsilon": 0.10835983278310574,
+   "mean_loss": 20.289486376444497,
+   "seconds": 2.891786399995908
+  },
+  {
+   "episode": 111,
+   "seed": 382616794,
+   "opponent": "dsm",
+   "seat": 1,
+   "bank": 3523.0,
+   "opponent_bank": 181054.0,
+   "margin": -177531.0,
+   "reward": -60.17700000000001,
+   "choices": [
+    9,
+    6,
+    7,
+    1,
+    7
+   ],
+   "epsilon": 0.10619263612744362,
+   "mean_loss": 20.51122482617696,
+   "seconds": 95.07233120000456
+  },
+  {
+   "episode": 112,
+   "seed": 1945796452,
+   "opponent": "farmcore",
+   "seat": 0,
+   "bank": 2790.0,
+   "opponent_bank": 168481.0,
+   "margin": -165691.0,
+   "reward": -56.23033333333333,
+   "choices": [
+    1,
+    8,
+    5,
+    10,
+    6
+   ],
+   "epsilon": 0.10406878340489474,
+   "mean_loss": 16.51384971936544,
+   "seconds": 44.30283959998633
+  },
+  {
+   "episode": 113,
+   "seed": 1170908608,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4325.0,
+   "opponent_bank": 152689.0,
+   "margin": -148364.0,
+   "reward": -50.45466666666667,
+   "choices": [
+    1,
+    7,
+    10,
+    5,
+    7
+   ],
+   "epsilon": 0.10198740773679685,
+   "mean_loss": 17.54494059085846,
+   "seconds": 3.0639692000113428
+  },
+  {
+   "episode": 114,
+   "seed": 359468133,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 1404.0,
+   "opponent_bank": 133522.0,
+   "margin": -132118.0,
+   "reward": -45.03933333333334,
+   "choices": [
+    0,
+    9,
+    0,
+    9,
+    12
+   ],
+   "epsilon": 0.09994765958206091,
+   "mean_loss": 19.237726219495137,
+   "seconds": 3.1484500999795273
+  },
+  {
+   "episode": 115,
+   "seed": 1864143783,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4349.0,
+   "opponent_bank": 145397.0,
+   "margin": -141048.0,
+   "reward": -48.016000000000005,
+   "choices": [
+    5,
+    2,
+    5,
+    9,
+    9
+   ],
+   "epsilon": 0.0979487063904197,
+   "mean_loss": 14.305974690119426,
+   "seconds": 2.3257440000015777
+  },
+  {
+   "episode": 116,
+   "seed": 1766373713,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 2073.0,
+   "opponent_bank": 164132.0,
+   "margin": -162059.0,
+   "reward": -55.019666666666666,
+   "choices": [
+    6,
+    1,
+    1,
+    1,
+    21
+   ],
+   "epsilon": 0.0959897322626113,
+   "mean_loss": 23.681105772654217,
+   "seconds": 2.8539379999856465
+  },
+  {
+   "episode": 117,
+   "seed": 690696729,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2174.0,
+   "opponent_bank": 170711.0,
+   "margin": -168537.0,
+   "reward": -57.179,
+   "choices": [
+    4,
+    5,
+    4,
+    9,
+    8
+   ],
+   "epsilon": 0.09406993761735907,
+   "mean_loss": 15.804752302169799,
+   "seconds": 2.9274622999946587
+  },
+  {
+   "episode": 118,
+   "seed": 2247313,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 2384.0,
+   "opponent_bank": 137540.0,
+   "margin": -135156.0,
+   "reward": -46.05200000000001,
+   "choices": [
+    1,
+    5,
+    5,
+    8,
+    11
+   ],
+   "epsilon": 0.0921885388650119,
+   "mean_loss": 16.339884980519614,
+   "seconds": 3.315434800024377
+  },
+  {
+   "episode": 119,
+   "seed": 1848792348,
+   "opponent": "dsm",
+   "seat": 0,
+   "bank": 3385.0,
+   "opponent_bank": 217217.0,
+   "margin": -213832.0,
+   "reward": -72.27733333333333,
+   "choices": [
+    11,
+    0,
+    4,
+    2,
+    13
+   ],
+   "epsilon": 0.09034476808771166,
+   "mean_loss": 14.136465374628703,
+   "seconds": 90.24673119999352
+  },
+  {
+   "episode": 120,
+   "seed": 1382281460,
+   "opponent": "farmcore",
+   "seat": 1,
+   "bank": 1757.0,
+   "opponent_bank": 206829.0,
+   "margin": -205072.0,
+   "reward": -69.35733333333333,
+   "choices": [
+    0,
+    6,
+    1,
+    10,
+    13
+   ],
+   "epsilon": 0.08853787272595742,
+   "mean_loss": 12.632600434621175,
+   "seconds": 44.914002100005746
+  },
+  {
+   "episode": 121,
+   "seed": 774139538,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 402.0,
+   "opponent_bank": 201029.0,
+   "margin": -200627.0,
+   "reward": -67.87566666666667,
+   "choices": [
+    9,
+    8,
+    0,
+    0,
+    13
+   ],
+   "epsilon": 0.08676711527143827,
+   "mean_loss": 15.257107067108155,
+   "seconds": 2.6847746999992523
+  },
+  {
+   "episode": 122,
+   "seed": 1463482459,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2593.0,
+   "opponent_bank": 185463.0,
+   "margin": -182870.0,
+   "reward": -61.95666666666668,
+   "choices": [
+    0,
+    6,
+    5,
+    11,
+    8
+   ],
+   "epsilon": 0.0850317729660095,
+   "mean_loss": 13.73732172648112,
+   "seconds": 2.880606099992292
+  },
+  {
+   "episode": 123,
+   "seed": 1164993331,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3150.0,
+   "opponent_bank": 163601.0,
+   "margin": -160451.0,
+   "reward": -54.483666666666664,
+   "choices": [
+    1,
+    11,
+    3,
+    9,
+    6
+   ],
+   "epsilon": 0.08333113750668932,
+   "mean_loss": 13.146317982673645,
+   "seconds": 2.686142100021243
+  },
+  {
+   "episode": 124,
+   "seed": 753369276,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2852.0,
+   "opponent_bank": 152755.0,
+   "margin": -149903.0,
+   "reward": -50.967666666666666,
+   "choices": [
+    6,
+    10,
+    4,
+    1,
+    9
+   ],
+   "epsilon": 0.08166451475655553,
+   "mean_loss": 12.26879431406657,
+   "seconds": 3.387510500004282
+  },
+  {
+   "episode": 125,
+   "seed": 201788396,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 1408.0,
+   "opponent_bank": 125373.0,
+   "margin": -123965.0,
+   "reward": -42.32166666666666,
+   "choices": [
+    9,
+    9,
+    2,
+    3,
+    7
+   ],
+   "epsilon": 0.08003122446142442,
+   "mean_loss": 12.007434741655986,
+   "seconds": 2.712737299996661
+  },
+  {
+   "episode": 126,
+   "seed": 1251433465,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 1287.0,
+   "opponent_bank": 145028.0,
+   "margin": -143741.0,
+   "reward": -48.913666666666664,
+   "choices": [
+    3,
+    13,
+    0,
+    6,
+    8
+   ],
+   "epsilon": 0.07843059997219594,
+   "mean_loss": 11.259628971417746,
+   "seconds": 2.205319100001361
+  },
+  {
+   "episode": 127,
+   "seed": 1784633965,
+   "opponent": "dsm",
+   "seat": 1,
+   "bank": 1694.0,
+   "opponent_bank": 219625.0,
+   "margin": -217931.0,
+   "reward": -73.64366666666666,
+   "choices": [
+    1,
+    7,
+    4,
+    7,
+    11
+   ],
+   "epsilon": 0.07686198797275202,
+   "mean_loss": 12.249146350224812,
+   "seconds": 94.4179063999909
+  },
+  {
+   "episode": 128,
+   "seed": 1380633298,
+   "opponent": "farmcore",
+   "seat": 0,
+   "bank": 838.0,
+   "opponent_bank": 198161.0,
+   "margin": -197323.0,
+   "reward": -66.77433333333333,
+   "choices": [
+    9,
+    5,
+    0,
+    3,
+    13
+   ],
+   "epsilon": 0.07532474821329699,
+   "mean_loss": 10.431294584274292,
+   "seconds": 45.03517550000106
+  },
+  {
+   "episode": 129,
+   "seed": 662079804,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2210.0,
+   "opponent_bank": 192432.0,
+   "margin": -190222.0,
+   "reward": -64.40733333333334,
+   "choices": [
+    3,
+    12,
+    2,
+    1,
+    12
+   ],
+   "epsilon": 0.07381825324903105,
+   "mean_loss": 10.908579262097676,
+   "seconds": 2.2536077999975532
+  },
+  {
+   "episode": 130,
+   "seed": 1221095644,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 2699.0,
+   "opponent_bank": 152555.0,
+   "margin": -149856.0,
+   "reward": -50.952000000000005,
+   "choices": [
+    0,
+    8,
+    1,
+    10,
+    11
+   ],
+   "epsilon": 0.07234188818405042,
+   "mean_loss": 8.810577702522277,
+   "seconds": 2.329321400000481
+  },
+  {
+   "episode": 131,
+   "seed": 741058357,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2691.0,
+   "opponent_bank": 186734.0,
+   "margin": -184043.0,
+   "reward": -62.34766666666666,
+   "choices": [
+    9,
+    10,
+    1,
+    2,
+    8
+   ],
+   "epsilon": 0.07089505042036941,
+   "mean_loss": 9.512948266665141,
+   "seconds": 2.608784799987916
+  },
+  {
+   "episode": 132,
+   "seed": 661136073,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 406.0,
+   "opponent_bank": 172964.0,
+   "margin": -172558.0,
+   "reward": -58.519333333333336,
+   "choices": [
+    1,
+    15,
+    0,
+    4,
+    10
+   ],
+   "epsilon": 0.06947714941196202,
+   "mean_loss": 7.677463849385579,
+   "seconds": 2.5224293999781366
+  },
+  {
+   "episode": 133,
+   "seed": 931358944,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2949.0,
+   "opponent_bank": 137861.0,
+   "margin": -134912.0,
+   "reward": -45.97066666666667,
+   "choices": [
+    5,
+    5,
+    8,
+    7,
+    5
+   ],
+   "epsilon": 0.06808760642372277,
+   "mean_loss": 8.641094493865968,
+   "seconds": 3.20230669999728
+  },
+  {
+   "episode": 134,
+   "seed": 2022191435,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 664.0,
+   "opponent_bank": 167421.0,
+   "margin": -166757.0,
+   "reward": -56.585666666666675,
+   "choices": [
+    0,
+    17,
+    2,
+    3,
+    8
+   ],
+   "epsilon": 0.06672585429524831,
+   "mean_loss": 7.063748486836752,
+   "seconds": 1.9936398999998346
+  },
+  {
+   "episode": 135,
+   "seed": 1591381473,
+   "opponent": "dsm",
+   "seat": 0,
+   "bank": 2072.0,
+   "opponent_bank": 246684.0,
+   "margin": -244612.0,
+   "reward": -82.53733333333331,
+   "choices": [
+    8,
+    3,
+    4,
+    0,
+    15
+   ],
+   "epsilon": 0.06539133720934334,
+   "mean_loss": 7.1821383794148765,
+   "seconds": 91.29615800001193
+  },
+  {
+   "episode": 136,
+   "seed": 58539968,
+   "opponent": "farmcore",
+   "seat": 1,
+   "bank": 2022.0,
+   "opponent_bank": 179460.0,
+   "margin": -177438.0,
+   "reward": -60.14600000000001,
+   "choices": [
+    13,
+    6,
+    1,
+    0,
+    10
+   ],
+   "epsilon": 0.06408351046515648,
+   "mean_loss": 7.436721340815226,
+   "seconds": 44.37190910000936
+  },
+  {
+   "episode": 137,
+   "seed": 1772576945,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 2548.0,
+   "opponent_bank": 177069.0,
+   "margin": -174521.0,
+   "reward": -59.17366666666667,
+   "choices": [
+    9,
+    8,
+    6,
+    0,
+    7
+   ],
+   "epsilon": 0.06280184025585335,
+   "mean_loss": 6.485924832026163,
+   "seconds": 2.511579999991227
+  },
+  {
+   "episode": 138,
+   "seed": 361615004,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 1283.0,
+   "opponent_bank": 143521.0,
+   "margin": -142238.0,
+   "reward": -48.41266666666666,
+   "choices": [
+    1,
+    4,
+    5,
+    9,
+    11
+   ],
+   "epsilon": 0.061545803450736285,
+   "mean_loss": 7.304232764244079,
+   "seconds": 3.0331479999877047
+  },
+  {
+   "episode": 139,
+   "seed": 1116424461,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 1200.0,
+   "opponent_bank": 169934.0,
+   "margin": -168734.0,
+   "reward": -57.24466666666666,
+   "choices": [
+    5,
+    9,
+    1,
+    0,
+    15
+   ],
+   "epsilon": 0.060314887381721555,
+   "mean_loss": 6.194038168589274,
+   "seconds": 2.0637902000162285
+  },
+  {
+   "episode": 140,
+   "seed": 620746642,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 1154.0,
+   "opponent_bank": 204528.0,
+   "margin": -203374.0,
+   "reward": -68.79133333333334,
+   "choices": [
+    2,
+    11,
+    4,
+    4,
+    9
+   ],
+   "epsilon": 0.05910858963408712,
+   "mean_loss": 6.08067966302236,
+   "seconds": 2.5435365999874193
+  },
+  {
+   "episode": 141,
+   "seed": 1684477744,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 1017.0,
+   "opponent_bank": 157574.0,
+   "margin": -156557.0,
+   "reward": -53.185666666666656,
+   "choices": [
+    0,
+    17,
+    0,
+    1,
+    12
+   ],
+   "epsilon": 0.05792641784140538,
+   "mean_loss": 5.376005772749583,
+   "seconds": 2.1212280000036117
+  },
+  {
+   "episode": 142,
+   "seed": 810238026,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2276.0,
+   "opponent_bank": 198178.0,
+   "margin": -195902.0,
+   "reward": -66.30066666666667,
+   "choices": [
+    6,
+    12,
+    6,
+    0,
+    6
+   ],
+   "epsilon": 0.05676788948457727,
+   "mean_loss": 5.865396809577942,
+   "seconds": 2.775495799985947
+  },
+  {
+   "episode": 143,
+   "seed": 1789734664,
+   "opponent": "dsm",
+   "seat": 1,
+   "bank": 2317.0,
+   "opponent_bank": 203409.0,
+   "margin": -201092.0,
+   "reward": -68.03066666666668,
+   "choices": [
+    6,
+    8,
+    4,
+    6,
+    6
+   ],
+   "epsilon": 0.055632531694885724,
+   "mean_loss": 4.899773188432058,
+   "seconds": 97.12795389999519
+  },
+  {
+   "episode": 144,
+   "seed": 1253805523,
+   "opponent": "farmcore",
+   "seat": 0,
+   "bank": 1325.0,
+   "opponent_bank": 193595.0,
+   "margin": -192270.0,
+   "reward": -65.09,
+   "choices": [
+    6,
+    9,
+    3,
+    2,
+    10
+   ],
+   "epsilon": 0.054519881060988006,
+   "mean_loss": 4.664733409881592,
+   "seconds": 45.75199449999491
+  },
+  {
+   "episode": 145,
+   "seed": 1679513633,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2129.0,
+   "opponent_bank": 163109.0,
+   "margin": -160980.0,
+   "reward": -54.65999999999999,
+   "choices": [
+    0,
+    6,
+    4,
+    0,
+    20
+   ],
+   "epsilon": 0.05342948343976824,
+   "mean_loss": 4.7898369312286375,
+   "seconds": 2.214956500014523
+  },
+  {
+   "episode": 146,
+   "seed": 235288235,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4485.0,
+   "opponent_bank": 218468.0,
+   "margin": -213983.0,
+   "reward": -72.32766666666666,
+   "choices": [
+    1,
+    5,
+    7,
+    8,
+    9
+   ],
+   "epsilon": 0.052360893770972874,
+   "mean_loss": 4.197680668036143,
+   "seconds": 1.8172574999916833
+  },
+  {
+   "episode": 147,
+   "seed": 440866317,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 1295.0,
+   "opponent_bank": 189757.0,
+   "margin": -188462.0,
+   "reward": -63.82066666666667,
+   "choices": [
+    2,
+    14,
+    4,
+    4,
+    6
+   ],
+   "epsilon": 0.05131367589555342,
+   "mean_loss": 5.266713758309682,
+   "seconds": 2.409892800002126
+  },
+  {
+   "episode": 148,
+   "seed": 1736197717,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 1910.0,
+   "opponent_bank": 165791.0,
+   "margin": -163881.0,
+   "reward": -55.626999999999995,
+   "choices": [
+    5,
+    7,
+    4,
+    2,
+    12
+   ],
+   "epsilon": 0.05028740237764235,
+   "mean_loss": 4.05904008547465,
+   "seconds": 2.302498300006846
+  },
+  {
+   "episode": 149,
+   "seed": 217373307,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3925.0,
+   "opponent_bank": 170942.0,
+   "margin": -167017.0,
+   "reward": -56.67233333333333,
+   "choices": [
+    0,
+    0,
+    6,
+    8,
+    16
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 3.97494725783666,
+   "seconds": 2.315380100015318
+  },
+  {
+   "episode": 150,
+   "seed": 761062406,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 1630.0,
+   "opponent_bank": 157579.0,
+   "margin": -155949.0,
+   "reward": -52.983,
+   "choices": [
+    6,
+    11,
+    3,
+    1,
+    9
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 4.08164218266805,
+   "seconds": 2.252906299981987
+  },
+  {
+   "episode": 151,
+   "seed": 511898902,
+   "opponent": "dsm",
+   "seat": 0,
+   "bank": 1250.0,
+   "opponent_bank": 206680.0,
+   "margin": -205430.0,
+   "reward": -69.47666666666666,
+   "choices": [
+    7,
+    12,
+    3,
+    2,
+    6
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 4.051167917251587,
+   "seconds": 97.86270089997561
+  },
+  {
+   "episode": 152,
+   "seed": 1226443341,
+   "opponent": "farmcore",
+   "seat": 1,
+   "bank": 1535.0,
+   "opponent_bank": 137926.0,
+   "margin": -136391.0,
+   "reward": -46.46366666666667,
+   "choices": [
+    4,
+    10,
+    2,
+    0,
+    14
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 3.3817203561464946,
+   "seconds": 43.55700629999046
+  },
+  {
+   "episode": 153,
+   "seed": 813519679,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 2648.0,
+   "opponent_bank": 108481.0,
+   "margin": -105833.0,
+   "reward": -36.27766666666666,
+   "choices": [
+    4,
+    13,
+    5,
+    7,
+    1
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 3.259304070472717,
+   "seconds": 2.3073551999987103
+  },
+  {
+   "episode": 154,
+   "seed": 281668860,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 1907.0,
+   "opponent_bank": 181190.0,
+   "margin": -179283.0,
+   "reward": -60.76100000000001,
+   "choices": [
+    5,
+    6,
+    4,
+    4,
+    11
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 3.320462950070699,
+   "seconds": 1.8995756000222173
+  },
+  {
+   "episode": 155,
+   "seed": 1784509737,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 2087.0,
+   "opponent_bank": 170201.0,
+   "margin": -168114.0,
+   "reward": -57.038,
+   "choices": [
+    7,
+    12,
+    0,
+    2,
+    9
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 3.2592360734939576,
+   "seconds": 2.1603665000002366
+  },
+  {
+   "episode": 156,
+   "seed": 622529136,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2694.0,
+   "opponent_bank": 172350.0,
+   "margin": -169656.0,
+   "reward": -57.55200000000001,
+   "choices": [
+    12,
+    1,
+    3,
+    13,
+    1
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 3.1822649280230206,
+   "seconds": 2.310905799997272
+  },
+  {
+   "episode": 157,
+   "seed": 1022669147,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 812.0,
+   "opponent_bank": 172824.0,
+   "margin": -172012.0,
+   "reward": -58.337333333333326,
+   "choices": [
+    0,
+    15,
+    0,
+    3,
+    12
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 3.6357730348904926,
+   "seconds": 2.395160299987765
+  },
+  {
+   "episode": 158,
+   "seed": 1569221861,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 1426.0,
+   "opponent_bank": 197913.0,
+   "margin": -196487.0,
+   "reward": -66.49566666666665,
+   "choices": [
+    7,
+    16,
+    3,
+    2,
+    2
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 3.1223002672195435,
+   "seconds": 2.4663463000033516
+  },
+  {
+   "episode": 159,
+   "seed": 1416559170,
+   "opponent": "dsm",
+   "seat": 1,
+   "bank": 2322.0,
+   "opponent_bank": 167551.0,
+   "margin": -165229.0,
+   "reward": -56.07633333333333,
+   "choices": [
+    10,
+    0,
+    3,
+    15,
+    2
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 3.049493400255839,
+   "seconds": 87.31254529999569
+  },
+  {
+   "episode": 160,
+   "seed": 898566211,
+   "opponent": "farmcore",
+   "seat": 0,
+   "bank": 2757.0,
+   "opponent_bank": 165665.0,
+   "margin": -162908.0,
+   "reward": -55.30266666666666,
+   "choices": [
+    0,
+    16,
+    1,
+    1,
+    12
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.6655782659848533,
+   "seconds": 44.194262799981516
+  },
+  {
+   "episode": 161,
+   "seed": 1260163146,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 1748.0,
+   "opponent_bank": 194451.0,
+   "margin": -192703.0,
+   "reward": -65.23433333333334,
+   "choices": [
+    7,
+    5,
+    3,
+    11,
+    4
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.7575388749440513,
+   "seconds": 3.014367099996889
+  },
+  {
+   "episode": 162,
+   "seed": 1132981225,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 1996.0,
+   "opponent_bank": 169406.0,
+   "margin": -167410.0,
+   "reward": -56.80333333333334,
+   "choices": [
+    0,
+    11,
+    3,
+    6,
+    10
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.4750251611073812,
+   "seconds": 2.4683526000007987
+  },
+  {
+   "episode": 163,
+   "seed": 1171128628,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 703.0,
+   "opponent_bank": 205786.0,
+   "margin": -205083.0,
+   "reward": -69.36099999999999,
+   "choices": [
+    0,
+    1,
+    0,
+    2,
+    27
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 3.008681841691335,
+   "seconds": 2.317524699989008
+  },
+  {
+   "episode": 164,
+   "seed": 1337276118,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 2203.0,
+   "opponent_bank": 200354.0,
+   "margin": -198151.0,
+   "reward": -67.05033333333334,
+   "choices": [
+    4,
+    17,
+    3,
+    1,
+    5
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.9005322734514873,
+   "seconds": 2.4078499999886844
+  },
+  {
+   "episode": 165,
+   "seed": 1083203796,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 1138.0,
+   "opponent_bank": 182786.0,
+   "margin": -181648.0,
+   "reward": -61.54933333333332,
+   "choices": [
+    0,
+    19,
+    3,
+    5,
+    3
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.020174523194631,
+   "seconds": 2.1685374999942724
+  },
+  {
+   "episode": 166,
+   "seed": 1246440919,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 699.0,
+   "opponent_bank": 185198.0,
+   "margin": -184499.0,
+   "reward": -62.49966666666666,
+   "choices": [
+    0,
+    6,
+    0,
+    0,
+    24
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.352989208698273,
+   "seconds": 2.0950661999813747
+  },
+  {
+   "episode": 167,
+   "seed": 905800079,
+   "opponent": "dsm",
+   "seat": 0,
+   "bank": 2321.0,
+   "opponent_bank": 202723.0,
+   "margin": -200402.0,
+   "reward": -67.80066666666666,
+   "choices": [
+    10,
+    4,
+    3,
+    9,
+    4
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.6354321678479513,
+   "seconds": 95.71397530002287
+  },
+  {
+   "episode": 168,
+   "seed": 872996925,
+   "opponent": "farmcore",
+   "seat": 1,
+   "bank": 1643.0,
+   "opponent_bank": 187511.0,
+   "margin": -185868.0,
+   "reward": -62.955999999999996,
+   "choices": [
+    0,
+    20,
+    2,
+    0,
+    8
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.665210310618083,
+   "seconds": 41.75411619999795
+  },
+  {
+   "episode": 169,
+   "seed": 2009489920,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 730.0,
+   "opponent_bank": 178742.0,
+   "margin": -178012.0,
+   "reward": -60.33733333333333,
+   "choices": [
+    6,
+    9,
+    2,
+    8,
+    5
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.1130612969398497,
+   "seconds": 3.3867974000168033
+  },
+  {
+   "episode": 170,
+   "seed": 504685986,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3429.0,
+   "opponent_bank": 170647.0,
+   "margin": -167218.0,
+   "reward": -56.73933333333334,
+   "choices": [
+    1,
+    7,
+    7,
+    14,
+    1
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.9892072161038716,
+   "seconds": 2.4169028000032995
+  },
+  {
+   "episode": 171,
+   "seed": 1956851725,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 2009.0,
+   "opponent_bank": 157910.0,
+   "margin": -155901.0,
+   "reward": -52.967,
+   "choices": [
+    13,
+    13,
+    1,
+    0,
+    3
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.076358465353648,
+   "seconds": 2.0583177999942563
+  },
+  {
+   "episode": 172,
+   "seed": 1811287408,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 1708.0,
+   "opponent_bank": 184741.0,
+   "margin": -183033.0,
+   "reward": -62.01100000000001,
+   "choices": [
+    4,
+    14,
+    1,
+    0,
+    11
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.1010563373565674,
+   "seconds": 2.1025352000142448
+  },
+  {
+   "episode": 173,
+   "seed": 218806785,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 801.0,
+   "opponent_bank": 176350.0,
+   "margin": -175549.0,
+   "reward": -59.51633333333332,
+   "choices": [
+    6,
+    15,
+    0,
+    0,
+    9
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.0608822544415792,
+   "seconds": 2.6358012999990024
+  },
+  {
+   "episode": 174,
+   "seed": 562840295,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2055.0,
+   "opponent_bank": 196233.0,
+   "margin": -194178.0,
+   "reward": -65.726,
+   "choices": [
+    3,
+    14,
+    4,
+    6,
+    3
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.206236227353414,
+   "seconds": 2.3808268000138924
+  },
+  {
+   "episode": 175,
+   "seed": 1191404920,
+   "opponent": "dsm",
+   "seat": 1,
+   "bank": 1276.0,
+   "opponent_bank": 193844.0,
+   "margin": -192568.0,
+   "reward": -65.18933333333334,
+   "choices": [
+    0,
+    19,
+    2,
+    2,
+    7
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.34450501203537,
+   "seconds": 91.0493104000052
+  },
+  {
+   "episode": 176,
+   "seed": 1917781312,
+   "opponent": "farmcore",
+   "seat": 0,
+   "bank": 2584.0,
+   "opponent_bank": 152217.0,
+   "margin": -149633.0,
+   "reward": -50.87766666666667,
+   "choices": [
+    7,
+    10,
+    1,
+    4,
+    8
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.9307808975378673,
+   "seconds": 41.48094730000594
+  },
+  {
+   "episode": 177,
+   "seed": 362047082,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 1297.0,
+   "opponent_bank": 161312.0,
+   "margin": -160015.0,
+   "reward": -54.33833333333331,
+   "choices": [
+    0,
+    18,
+    2,
+    2,
+    8
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.8193247934182486,
+   "seconds": 2.776243500004057
+  },
+  {
+   "episode": 178,
+   "seed": 1605084430,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 1015.0,
+   "opponent_bank": 141345.0,
+   "margin": -140330.0,
+   "reward": -47.776666666666664,
+   "choices": [
+    10,
+    17,
+    3,
+    0,
+    0
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.0887479265530904,
+   "seconds": 3.1287672000180464
+  },
+  {
+   "episode": 179,
+   "seed": 1990280611,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3393.0,
+   "opponent_bank": 146949.0,
+   "margin": -143556.0,
+   "reward": -48.852000000000004,
+   "choices": [
+    3,
+    13,
+    2,
+    0,
+    12
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.8852225224177042,
+   "seconds": 3.1693223000038415
+  },
+  {
+   "episode": 180,
+   "seed": 539715415,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3677.0,
+   "opponent_bank": 180844.0,
+   "margin": -177167.0,
+   "reward": -60.05566666666666,
+   "choices": [
+    0,
+    8,
+    7,
+    12,
+    3
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.2970554093519846,
+   "seconds": 2.638553500000853
+  },
+  {
+   "episode": 181,
+   "seed": 386424963,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2189.0,
+   "opponent_bank": 199676.0,
+   "margin": -197487.0,
+   "reward": -66.829,
+   "choices": [
+    2,
+    11,
+    4,
+    2,
+    11
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.8867900808652243,
+   "seconds": 2.753127100004349
+  },
+  {
+   "episode": 182,
+   "seed": 109348109,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 1380.0,
+   "opponent_bank": 209130.0,
+   "margin": -207750.0,
+   "reward": -70.25,
+   "choices": [
+    0,
+    23,
+    1,
+    0,
+    6
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.9789402842521668,
+   "seconds": 2.2567429000046104
+  },
+  {
+   "episode": 183,
+   "seed": 596037272,
+   "opponent": "dsm",
+   "seat": 0,
+   "bank": 2288.0,
+   "opponent_bank": 208288.0,
+   "margin": -206000.0,
+   "reward": -69.66666666666669,
+   "choices": [
+    0,
+    10,
+    1,
+    5,
+    14
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.7319642186164856,
+   "seconds": 97.8144821000169
+  },
+  {
+   "episode": 184,
+   "seed": 1637550897,
+   "opponent": "farmcore",
+   "seat": 1,
+   "bank": 2347.0,
+   "opponent_bank": 155201.0,
+   "margin": -152854.0,
+   "reward": -51.951333333333345,
+   "choices": [
+    14,
+    4,
+    2,
+    1,
+    9
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.0014177322387696,
+   "seconds": 45.37760989999515
+  },
+  {
+   "episode": 185,
+   "seed": 731848134,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 1016.0,
+   "opponent_bank": 151721.0,
+   "margin": -150705.0,
+   "reward": -51.235,
+   "choices": [
+    2,
+    19,
+    2,
+    1,
+    6
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.9469840625921886,
+   "seconds": 2.9033414000004996
+  },
+  {
+   "episode": 186,
+   "seed": 2111817934,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 1851.0,
+   "opponent_bank": 186851.0,
+   "margin": -185000.0,
+   "reward": -62.666666666666664,
+   "choices": [
+    12,
+    10,
+    4,
+    3,
+    1
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.8152626951535542,
+   "seconds": 2.266577900008997
+  },
+  {
+   "episode": 187,
+   "seed": 1011310379,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 2461.0,
+   "opponent_bank": 196027.0,
+   "margin": -193566.0,
+   "reward": -65.52199999999999,
+   "choices": [
+    0,
+    13,
+    5,
+    2,
+    10
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.7575396319230399,
+   "seconds": 2.145790400012629
+  },
+  {
+   "episode": 188,
+   "seed": 1827055883,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2197.0,
+   "opponent_bank": 150486.0,
+   "margin": -148289.0,
+   "reward": -50.42966666666667,
+   "choices": [
+    2,
+    8,
+    4,
+    7,
+    9
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.519785819451014,
+   "seconds": 2.8909134000132326
+  },
+  {
+   "episode": 189,
+   "seed": 625094646,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 1616.0,
+   "opponent_bank": 102278.0,
+   "margin": -100662.0,
+   "reward": -34.554,
+   "choices": [
+    20,
+    7,
+    0,
+    0,
+    3
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.7346799751122792,
+   "seconds": 3.165440299984766
+  },
+  {
+   "episode": 190,
+   "seed": 1299659166,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 1333.0,
+   "opponent_bank": 139928.0,
+   "margin": -138595.0,
+   "reward": -47.19833333333332,
+   "choices": [
+    20,
+    7,
+    1,
+    2,
+    0
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.5971335490544638,
+   "seconds": 2.6841926999913994
+  },
+  {
+   "episode": 191,
+   "seed": 2119412566,
+   "opponent": "dsm",
+   "seat": 1,
+   "bank": 2347.0,
+   "opponent_bank": 179335.0,
+   "margin": -176988.0,
+   "reward": -59.996,
+   "choices": [
+    5,
+    10,
+    3,
+    10,
+    2
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.0349639475345613,
+   "seconds": 93.42286600000807
+  },
+  {
+   "episode": 192,
+   "seed": 1339552111,
+   "opponent": "farmcore",
+   "seat": 0,
+   "bank": 2283.0,
+   "opponent_bank": 193254.0,
+   "margin": -190971.0,
+   "reward": -64.657,
+   "choices": [
+    6,
+    16,
+    5,
+    1,
+    2
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.6583066781361897,
+   "seconds": 45.05627930001356
+  },
+  {
+   "episode": 193,
+   "seed": 1964377344,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2472.0,
+   "opponent_bank": 199606.0,
+   "margin": -197134.0,
+   "reward": -66.71133333333333,
+   "choices": [
+    0,
+    10,
+    1,
+    12,
+    7
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.8805563807487489,
+   "seconds": 2.434250099991914
+  },
+  {
+   "episode": 194,
+   "seed": 1731391714,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 1245.0,
+   "opponent_bank": 122034.0,
+   "margin": -120789.0,
+   "reward": -41.263,
+   "choices": [
+    13,
+    11,
+    3,
+    0,
+    3
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.7208738207817078,
+   "seconds": 2.7411256000050344
+  },
+  {
+   "episode": 195,
+   "seed": 1003024178,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2125.0,
+   "opponent_bank": 186552.0,
+   "margin": -184427.0,
+   "reward": -62.47566666666667,
+   "choices": [
+    8,
+    16,
+    4,
+    2,
+    0
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.071130084991455,
+   "seconds": 1.8288627000001725
+  },
+  {
+   "episode": 196,
+   "seed": 1155044387,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 1762.0,
+   "opponent_bank": 148518.0,
+   "margin": -146756.0,
+   "reward": -49.91866666666667,
+   "choices": [
+    17,
+    8,
+    2,
+    0,
+    3
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.022667594750722,
+   "seconds": 2.5854638000018895
+  },
+  {
+   "episode": 197,
+   "seed": 1096900906,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 1987.0,
+   "opponent_bank": 182062.0,
+   "margin": -180075.0,
+   "reward": -61.025,
+   "choices": [
+    7,
+    14,
+    5,
+    0,
+    4
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.7718008557955425,
+   "seconds": 2.116722299979301
+  },
+  {
+   "episode": 198,
+   "seed": 512496704,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 1960.0,
+   "opponent_bank": 140862.0,
+   "margin": -138902.0,
+   "reward": -47.300666666666665,
+   "choices": [
+    17,
+    11,
+    0,
+    0,
+    2
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.9988130668799082,
+   "seconds": 2.7727416999987327
+  },
+  {
+   "episode": 199,
+   "seed": 688594583,
+   "opponent": "dsm",
+   "seat": 0,
+   "bank": 3774.0,
+   "opponent_bank": 159412.0,
+   "margin": -155638.0,
+   "reward": -52.87933333333333,
+   "choices": [
+    5,
+    13,
+    10,
+    0,
+    2
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.074601048231125,
+   "seconds": 93.05472519999603
+  },
+  {
+   "episode": 200,
+   "seed": 606599051,
+   "opponent": "farmcore",
+   "seat": 1,
+   "bank": 1362.0,
+   "opponent_bank": 177086.0,
+   "margin": -175724.0,
+   "reward": -59.574666666666666,
+   "choices": [
+    3,
+    13,
+    1,
+    0,
+    13
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.78133518298467,
+   "seconds": 46.337646300002234
+  },
+  {
+   "episode": 201,
+   "seed": 1302542290,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 1261.0,
+   "opponent_bank": 171910.0,
+   "margin": -170649.0,
+   "reward": -57.883,
+   "choices": [
+    21,
+    6,
+    2,
+    0,
+    1
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.75562095840772,
+   "seconds": 3.1918017999851145
+  },
+  {
+   "episode": 202,
+   "seed": 1628089520,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 5050.0,
+   "opponent_bank": 102480.0,
+   "margin": -97430.0,
+   "reward": -33.47666666666667,
+   "choices": [
+    13,
+    10,
+    5,
+    1,
+    1
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.008141992489497,
+   "seconds": 2.438056699989829
+  },
+  {
+   "episode": 203,
+   "seed": 558087294,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 1063.0,
+   "opponent_bank": 189934.0,
+   "margin": -188871.0,
+   "reward": -63.95700000000001,
+   "choices": [
+    7,
+    4,
+    3,
+    1,
+    15
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.9481622536977132,
+   "seconds": 2.085941500001354
+  },
+  {
+   "episode": 204,
+   "seed": 176737896,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4366.0,
+   "opponent_bank": 181005.0,
+   "margin": -176639.0,
+   "reward": -59.879666666666665,
+   "choices": [
+    3,
+    7,
+    5,
+    4,
+    11
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.982095605134964,
+   "seconds": 2.0873747000005096
+  },
+  {
+   "episode": 205,
+   "seed": 1746081846,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3197.0,
+   "opponent_bank": 208504.0,
+   "margin": -205307.0,
+   "reward": -69.43566666666666,
+   "choices": [
+    7,
+    4,
+    6,
+    12,
+    1
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.6549184918403625,
+   "seconds": 2.176459000009345
+  },
+  {
+   "episode": 206,
+   "seed": 657778129,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3408.0,
+   "opponent_bank": 195198.0,
+   "margin": -191790.0,
+   "reward": -64.92999999999999,
+   "choices": [
+    1,
+    10,
+    3,
+    2,
+    14
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.7593761285146077,
+   "seconds": 1.9793435000174213
+  },
+  {
+   "episode": 207,
+   "seed": 1936929846,
+   "opponent": "dsm",
+   "seat": 1,
+   "bank": 5629.0,
+   "opponent_bank": 196764.0,
+   "margin": -191135.0,
+   "reward": -64.71166666666667,
+   "choices": [
+    2,
+    21,
+    3,
+    4,
+    0
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.995104819536209,
+   "seconds": 97.17433380000875
+  },
+  {
+   "episode": 208,
+   "seed": 1835099608,
+   "opponent": "farmcore",
+   "seat": 0,
+   "bank": 2012.0,
+   "opponent_bank": 211268.0,
+   "margin": -209256.0,
+   "reward": -70.75200000000001,
+   "choices": [
+    6,
+    1,
+    5,
+    5,
+    13
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.0483978231747946,
+   "seconds": 44.38942849999876
+  },
+  {
+   "episode": 209,
+   "seed": 1897858027,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 2331.0,
+   "opponent_bank": 145809.0,
+   "margin": -143478.0,
+   "reward": -48.826,
+   "choices": [
+    5,
+    21,
+    2,
+    2,
+    0
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.7673203984896342,
+   "seconds": 3.0659270999894943
+  },
+  {
+   "episode": 210,
+   "seed": 829902770,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 5866.0,
+   "opponent_bank": 216391.0,
+   "margin": -210525.0,
+   "reward": -71.175,
+   "choices": [
+    0,
+    25,
+    2,
+    2,
+    1
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.065852036078771,
+   "seconds": 2.293194499972742
+  },
+  {
+   "episode": 211,
+   "seed": 363144507,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3827.0,
+   "opponent_bank": 182182.0,
+   "margin": -178355.0,
+   "reward": -60.45166666666667,
+   "choices": [
+    0,
+    10,
+    8,
+    12,
+    0
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.7126749773820242,
+   "seconds": 2.0607438999868464
+  },
+  {
+   "episode": 212,
+   "seed": 1803398699,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4678.0,
+   "opponent_bank": 153020.0,
+   "margin": -148342.0,
+   "reward": -50.44733333333332,
+   "choices": [
+    14,
+    11,
+    1,
+    0,
+    4
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.8756259977817535,
+   "seconds": 3.0572414999769535
+  },
+  {
+   "episode": 213,
+   "seed": 507030507,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4401.0,
+   "opponent_bank": 192433.0,
+   "margin": -188032.0,
+   "reward": -63.67733333333333,
+   "choices": [
+    3,
+    10,
+    12,
+    1,
+    4
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.179931553204854,
+   "seconds": 1.9139386000169907
+  },
+  {
+   "episode": 214,
+   "seed": 1050938437,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4344.0,
+   "opponent_bank": 167251.0,
+   "margin": -162907.0,
+   "reward": -55.30233333333332,
+   "choices": [
+    7,
+    10,
+    3,
+    1,
+    9
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.051914115746816,
+   "seconds": 2.303574199991999
+  },
+  {
+   "episode": 215,
+   "seed": 1408677642,
+   "opponent": "dsm",
+   "seat": 0,
+   "bank": 4316.0,
+   "opponent_bank": 163607.0,
+   "margin": -159291.0,
+   "reward": -54.097,
+   "choices": [
+    11,
+    9,
+    7,
+    1,
+    2
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.978125242392222,
+   "seconds": 83.4182284999988
+  },
+  {
+   "episode": 216,
+   "seed": 2139510871,
+   "opponent": "farmcore",
+   "seat": 1,
+   "bank": 3727.0,
+   "opponent_bank": 197619.0,
+   "margin": -193892.0,
+   "reward": -65.63066666666666,
+   "choices": [
+    5,
+    7,
+    8,
+    0,
+    10
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.189679143826167,
+   "seconds": 42.32398379998631
+  },
+  {
+   "episode": 217,
+   "seed": 1595821496,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4166.0,
+   "opponent_bank": 156489.0,
+   "margin": -152323.0,
+   "reward": -51.774333333333345,
+   "choices": [
+    16,
+    10,
+    3,
+    1,
+    0
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 1.9946881850560507,
+   "seconds": 2.6767823999980465
+  },
+  {
+   "episode": 218,
+   "seed": 1145335003,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3875.0,
+   "opponent_bank": 194857.0,
+   "margin": -190982.0,
+   "reward": -64.66066666666667,
+   "choices": [
+    3,
+    15,
+    6,
+    5,
+    1
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.7148875991503396,
+   "seconds": 2.5395480999723077
+  },
+  {
+   "episode": 219,
+   "seed": 61517957,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4223.0,
+   "opponent_bank": 172774.0,
+   "margin": -168551.0,
+   "reward": -57.18366666666667,
+   "choices": [
+    10,
+    10,
+    3,
+    7,
+    0
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.108461856842041,
+   "seconds": 2.491854499996407
+  },
+  {
+   "episode": 220,
+   "seed": 267282830,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 5752.0,
+   "opponent_bank": 136767.0,
+   "margin": -131015.0,
+   "reward": -44.67166666666667,
+   "choices": [
+    6,
+    11,
+    4,
+    0,
+    9
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.2775390267372133,
+   "seconds": 1.927852900000289
+  },
+  {
+   "episode": 221,
+   "seed": 940906411,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3716.0,
+   "opponent_bank": 128444.0,
+   "margin": -124728.0,
+   "reward": -42.576,
+   "choices": [
+    20,
+    6,
+    3,
+    0,
+    1
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.253458102544149,
+   "seconds": 2.075830900022993
+  },
+  {
+   "episode": 222,
+   "seed": 2057483614,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3964.0,
+   "opponent_bank": 172712.0,
+   "margin": -168748.0,
+   "reward": -57.249333333333325,
+   "choices": [
+    7,
+    8,
+    7,
+    8,
+    0
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.4105114082495374,
+   "seconds": 2.569519599986961
+  },
+  {
+   "episode": 223,
+   "seed": 1308939863,
+   "opponent": "dsm",
+   "seat": 1,
+   "bank": 4659.0,
+   "opponent_bank": 188160.0,
+   "margin": -183501.0,
+   "reward": -62.167,
+   "choices": [
+    1,
+    13,
+    3,
+    12,
+    1
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.174621758858363,
+   "seconds": 100.29188840001007
+  },
+  {
+   "episode": 224,
+   "seed": 1626825803,
+   "opponent": "farmcore",
+   "seat": 0,
+   "bank": 4626.0,
+   "opponent_bank": 147920.0,
+   "margin": -143294.0,
+   "reward": -48.76466666666667,
+   "choices": [
+    3,
+    18,
+    3,
+    3,
+    3
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.5305359224478403,
+   "seconds": 43.559741400007624
+  },
+  {
+   "episode": 225,
+   "seed": 2017702333,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4072.0,
+   "opponent_bank": 184189.0,
+   "margin": -180117.0,
+   "reward": -61.039,
+   "choices": [
+    18,
+    6,
+    2,
+    0,
+    4
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.0195502897103625,
+   "seconds": 2.360709400003543
+  },
+  {
+   "episode": 226,
+   "seed": 695742798,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4636.0,
+   "opponent_bank": 203757.0,
+   "margin": -199121.0,
+   "reward": -67.37366666666667,
+   "choices": [
+    6,
+    0,
+    1,
+    11,
+    12
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.2830240190029145,
+   "seconds": 2.2209173000010196
+  },
+  {
+   "episode": 227,
+   "seed": 1230617713,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3994.0,
+   "opponent_bank": 152653.0,
+   "margin": -148659.0,
+   "reward": -50.553,
+   "choices": [
+    17,
+    4,
+    3,
+    5,
+    1
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.20333261291186,
+   "seconds": 2.8595796000154223
+  },
+  {
+   "episode": 228,
+   "seed": 2028953638,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4483.0,
+   "opponent_bank": 144785.0,
+   "margin": -140302.0,
+   "reward": -47.76733333333333,
+   "choices": [
+    1,
+    4,
+    5,
+    8,
+    12
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.494284548362096,
+   "seconds": 2.590508699999191
+  },
+  {
+   "episode": 229,
+   "seed": 377582409,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4736.0,
+   "opponent_bank": 131056.0,
+   "margin": -126320.0,
+   "reward": -43.10666666666667,
+   "choices": [
+    19,
+    1,
+    4,
+    6,
+    0
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.995174835125605,
+   "seconds": 2.580958999984432
+  },
+  {
+   "episode": 230,
+   "seed": 1059581496,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 5231.0,
+   "opponent_bank": 143690.0,
+   "margin": -138459.0,
+   "reward": -47.153000000000006,
+   "choices": [
+    20,
+    0,
+    1,
+    9,
+    0
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.6619978109995523,
+   "seconds": 2.2578523000120185
+  },
+  {
+   "episode": 231,
+   "seed": 531767204,
+   "opponent": "dsm",
+   "seat": 0,
+   "bank": 4022.0,
+   "opponent_bank": 158426.0,
+   "margin": -154404.0,
+   "reward": -52.46799999999999,
+   "choices": [
+    20,
+    0,
+    6,
+    4,
+    0
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.721839447816213,
+   "seconds": 99.14079430000857
+  },
+  {
+   "episode": 232,
+   "seed": 1374969578,
+   "opponent": "farmcore",
+   "seat": 1,
+   "bank": 4191.0,
+   "opponent_bank": 161596.0,
+   "margin": -157405.0,
+   "reward": -53.46833333333333,
+   "choices": [
+    21,
+    0,
+    4,
+    5,
+    0
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.090744282801946,
+   "seconds": 41.11127160000615
+  },
+  {
+   "episode": 233,
+   "seed": 1944481633,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 4594.0,
+   "opponent_bank": 167266.0,
+   "margin": -162672.0,
+   "reward": -55.224000000000004,
+   "choices": [
+    13,
+    0,
+    4,
+    13,
+    0
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.5154229005177817,
+   "seconds": 2.4553765000018757
+  },
+  {
+   "episode": 234,
+   "seed": 649536817,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 5207.0,
+   "opponent_bank": 187479.0,
+   "margin": -182272.0,
+   "reward": -61.75733333333331,
+   "choices": [
+    17,
+    4,
+    2,
+    7,
+    0
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.223368042707443,
+   "seconds": 2.451054100005422
+  },
+  {
+   "episode": 235,
+   "seed": 123760538,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3796.0,
+   "opponent_bank": 147323.0,
+   "margin": -143527.0,
+   "reward": -48.842333333333336,
+   "choices": [
+    3,
+    23,
+    2,
+    2,
+    0
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.7984218120574953,
+   "seconds": 3.00829870000598
+  },
+  {
+   "episode": 236,
+   "seed": 666454148,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 4943.0,
+   "opponent_bank": 195468.0,
+   "margin": -190525.0,
+   "reward": -64.50833333333333,
+   "choices": [
+    0,
+    1,
+    5,
+    10,
+    14
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.3623281955718993,
+   "seconds": 2.162756100005936
+  },
+  {
+   "episode": 237,
+   "seed": 1097907885,
+   "opponent": "original",
+   "seat": 1,
+   "bank": 3580.0,
+   "opponent_bank": 132013.0,
+   "margin": -128433.0,
+   "reward": -43.81100000000001,
+   "choices": [
+    13,
+    4,
+    5,
+    8,
+    0
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.4279294570287067,
+   "seconds": 3.0503958000044804
+  },
+  {
+   "episode": 238,
+   "seed": 1568385237,
+   "opponent": "original",
+   "seat": 0,
+   "bank": 3893.0,
+   "opponent_bank": 120215.0,
+   "margin": -116322.0,
+   "reward": -39.774,
+   "choices": [
+    13,
+    1,
+    2,
+    13,
+    1
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 3.04330731232961,
+   "seconds": 2.524240099999588
+  },
+  {
+   "episode": 239,
+   "seed": 1624671975,
+   "opponent": "dsm",
+   "seat": 1,
+   "bank": 4847.0,
+   "opponent_bank": 183978.0,
+   "margin": -179131.0,
+   "reward": -60.71033333333334,
+   "choices": [
+    9,
+    7,
+    3,
+    10,
+    1
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.9128132204214734,
+   "seconds": 101.43174159998307
+  },
+  {
+   "episode": 240,
+   "seed": 68087765,
+   "opponent": "farmcore",
+   "seat": 0,
+   "bank": 1469.0,
+   "opponent_bank": 156668.0,
+   "margin": -155199.0,
+   "reward": -52.733000000000004,
+   "choices": [
+    4,
+    8,
+    1,
+    13,
+    4
+   ],
+   "epsilon": 0.05,
+   "mean_loss": 2.479409764210383,
+   "seconds": 43.60645389999263
+  }
+ ]
+}

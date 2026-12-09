@@ -1,0 +1,1134 @@
+{
+ "reference": {
+  "fixed_1": {
+   "win_rate": 1,
+   "margin": 76.0
+  },
+  "fixed_2": {
+   "win_rate": 0.75,
+   "margin": 261.0
+  },
+  "baseline": {
+   "win_rate": 0,
+   "margin": 0.0
+  }
+ },
+ "learners": {
+  "ddqn_market_0": [
+   {
+    "episode": 20,
+    "win_rate": 0,
+    "margin": 0.0
+   },
+   {
+    "episode": 40,
+    "win_rate": 0.75,
+    "margin": 65.25
+   },
+   {
+    "episode": 60,
+    "win_rate": 0.75,
+    "margin": 89.5
+   },
+   {
+    "episode": 80,
+    "win_rate": 0.5,
+    "margin": 31.25
+   },
+   {
+    "episode": 100,
+    "win_rate": 1,
+    "margin": 146.5
+   },
+   {
+    "episode": 120,
+    "win_rate": 0.75,
+    "margin": 149.5
+   },
+   {
+    "episode": 140,
+    "win_rate": 0.75,
+    "margin": 196.25
+   },
+   {
+    "episode": 160,
+    "win_rate": 0.75,
+    "margin": 163.25
+   },
+   {
+    "episode": 180,
+    "win_rate": 0.75,
+    "margin": 165.0
+   },
+   {
+    "episode": 200,
+    "win_rate": 0.75,
+    "margin": 195.5
+   },
+   {
+    "episode": 220,
+    "win_rate": 0.5,
+    "margin": 147.5
+   },
+   {
+    "episode": 240,
+    "win_rate": 0.5,
+    "margin": 118.5
+   }
+  ],
+  "ddqn_market_1": [
+   {
+    "episode": 20,
+    "win_rate": 0.75,
+    "margin": 157.25
+   },
+   {
+    "episode": 40,
+    "win_rate": 0.75,
+    "margin": 141.0
+   },
+   {
+    "episode": 60,
+    "win_rate": 1,
+    "margin": 181.75
+   },
+   {
+    "episode": 80,
+    "win_rate": 0.75,
+    "margin": 163.0
+   },
+   {
+    "episode": 100,
+    "win_rate": 0.75,
+    "margin": 166.5
+   },
+   {
+    "episode": 120,
+    "win_rate": 0.75,
+    "margin": 163.0
+   },
+   {
+    "episode": 140,
+    "win_rate": 0.75,
+    "margin": 192.0
+   },
+   {
+    "episode": 160,
+    "win_rate": 0.75,
+    "margin": 222.5
+   },
+   {
+    "episode": 180,
+    "win_rate": 0.75,
+    "margin": 170.0
+   },
+   {
+    "episode": 200,
+    "win_rate": 0.75,
+    "margin": 233.5
+   },
+   {
+    "episode": 220,
+    "win_rate": 0.75,
+    "margin": 202.75
+   },
+   {
+    "episode": 240,
+    "win_rate": 0.75,
+    "margin": 156.25
+   }
+  ],
+  "ddqn_market_2": [
+   {
+    "episode": 20,
+    "win_rate": 0.75,
+    "margin": 122.0
+   },
+   {
+    "episode": 40,
+    "win_rate": 1,
+    "margin": 76.0
+   },
+   {
+    "episode": 60,
+    "win_rate": 0.75,
+    "margin": 64.5
+   },
+   {
+    "episode": 80,
+    "win_rate": 0.75,
+    "margin": 63.25
+   },
+   {
+    "episode": 100,
+    "win_rate": 1,
+    "margin": 76.0
+   },
+   {
+    "episode": 120,
+    "win_rate": 1,
+    "margin": 76.5
+   },
+   {
+    "episode": 140,
+    "win_rate": 1,
+    "margin": 76.5
+   },
+   {
+    "episode": 160,
+    "win_rate": 1,
+    "margin": 103.0
+   },
+   {
+    "episode": 180,
+    "win_rate": 1,
+    "margin": 88.5
+   },
+   {
+    "episode": 200,
+    "win_rate": 1,
+    "margin": 88.75
+   },
+   {
+    "episode": 220,
+    "win_rate": 1,
+    "margin": 57.0
+   },
+   {
+    "episode": 240,
+    "win_rate": 1,
+    "margin": 107.25
+   }
+  ],
+  "ddqn_nomarket_0": [
+   {
+    "episode": 20,
+    "win_rate": 1,
+    "margin": 200.75
+   },
+   {
+    "episode": 40,
+    "win_rate": 0.75,
+    "margin": 206.0
+   },
+   {
+    "episode": 60,
+    "win_rate": 0.75,
+    "margin": 198.25
+   },
+   {
+    "episode": 80,
+    "win_rate": 0.75,
+    "margin": 62.75
+   },
+   {
+    "episode": 100,
+    "win_rate": 0.75,
+    "margin": 242.75
+   },
+   {
+    "episode": 120,
+    "win_rate": 0.75,
+    "margin": 236.0
+   },
+   {
+    "episode": 140,
+    "win_rate": 0.75,
+    "margin": 219.75
+   },
+   {
+    "episode": 160,
+    "win_rate": 1,
+    "margin": 229.75
+   },
+   {
+    "episode": 180,
+    "win_rate": 0.75,
+    "margin": 183.0
+   },
+   {
+    "episode": 200,
+    "win_rate": 0.75,
+    "margin": 212.25
+   },
+   {
+    "episode": 220,
+    "win_rate": 0.75,
+    "margin": 201.75
+   },
+   {
+    "episode": 240,
+    "win_rate": 0.75,
+    "margin": 202.25
+   }
+  ],
+  "ddqn_nomarket_1": [
+   {
+    "episode": 20,
+    "win_rate": 0.75,
+    "margin": 105.25
+   },
+   {
+    "episode": 40,
+    "win_rate": 0.75,
+    "margin": 245.75
+   },
+   {
+    "episode": 60,
+    "win_rate": 0.25,
+    "margin": 18.5
+   },
+   {
+    "episode": 80,
+    "win_rate": 0.75,
+    "margin": 195.5
+   },
+   {
+    "episode": 100,
+    "win_rate": 0.5,
+    "margin": 13.75
+   },
+   {
+    "episode": 120,
+    "win_rate": 0.75,
+    "margin": 170.75
+   },
+   {
+    "episode": 140,
+    "win_rate": 0.75,
+    "margin": 171.25
+   },
+   {
+    "episode": 160,
+    "win_rate": 0.75,
+    "margin": 233.0
+   },
+   {
+    "episode": 180,
+    "win_rate": 0.75,
+    "margin": 231.25
+   },
+   {
+    "episode": 200,
+    "win_rate": 0.75,
+    "margin": 238.0
+   },
+   {
+    "episode": 220,
+    "win_rate": 0.75,
+    "margin": 183.0
+   },
+   {
+    "episode": 240,
+    "win_rate": 0.75,
+    "margin": 183.0
+   }
+  ],
+  "ddqn_nomarket_2": [
+   {
+    "episode": 20,
+    "win_rate": 0.75,
+    "margin": 167.25
+   },
+   {
+    "episode": 40,
+    "win_rate": 0.75,
+    "margin": 160.75
+   },
+   {
+    "episode": 60,
+    "win_rate": 0.75,
+    "margin": 214.5
+   },
+   {
+    "episode": 80,
+    "win_rate": 0.75,
+    "margin": 259.75
+   },
+   {
+    "episode": 100,
+    "win_rate": 0.75,
+    "margin": 211.5
+   },
+   {
+    "episode": 120,
+    "win_rate": 0.75,
+    "margin": 91.75
+   },
+   {
+    "episode": 140,
+    "win_rate": 0.75,
+    "margin": 67.25
+   },
+   {
+    "episode": 160,
+    "win_rate": 0.75,
+    "margin": 241.75
+   },
+   {
+    "episode": 180,
+    "win_rate": 0.75,
+    "margin": 166.25
+   },
+   {
+    "episode": 200,
+    "win_rate": 0.75,
+    "margin": 173.5
+   },
+   {
+    "episode": 220,
+    "win_rate": 0.75,
+    "margin": 120.25
+   },
+   {
+    "episode": 240,
+    "win_rate": 0.75,
+    "margin": 87.25
+   }
+  ],
+  "qlearn_0": [
+   {
+    "episode": 20,
+    "win_rate": 0.5,
+    "margin": 62.25
+   },
+   {
+    "episode": 40,
+    "win_rate": 0.75,
+    "margin": 207.0
+   },
+   {
+    "episode": 60,
+    "win_rate": 0.75,
+    "margin": 228.0
+   },
+   {
+    "episode": 80,
+    "win_rate": 0.25,
+    "margin": 28.25
+   },
+   {
+    "episode": 100,
+    "win_rate": 0.75,
+    "margin": 100.75
+   },
+   {
+    "episode": 120,
+    "win_rate": 0.75,
+    "margin": 91.25
+   },
+   {
+    "episode": 140,
+    "win_rate": 0.75,
+    "margin": 91.25
+   },
+   {
+    "episode": 160,
+    "win_rate": 0.75,
+    "margin": 169.0
+   },
+   {
+    "episode": 180,
+    "win_rate": 0.75,
+    "margin": 170.75
+   },
+   {
+    "episode": 200,
+    "win_rate": 0.75,
+    "margin": 169.0
+   },
+   {
+    "episode": 220,
+    "win_rate": 1,
+    "margin": 76.25
+   },
+   {
+    "episode": 240,
+    "win_rate": 0.75,
+    "margin": 49.25
+   }
+  ],
+  "qlearn_1": [
+   {
+    "episode": 20,
+    "win_rate": 0.75,
+    "margin": 232.75
+   },
+   {
+    "episode": 40,
+    "win_rate": 0.75,
+    "margin": 184.5
+   },
+   {
+    "episode": 60,
+    "win_rate": 0.75,
+    "margin": 231.25
+   },
+   {
+    "episode": 80,
+    "win_rate": 1,
+    "margin": 122.75
+   },
+   {
+    "episode": 100,
+    "win_rate": 0.75,
+    "margin": 184.5
+   },
+   {
+    "episode": 120,
+    "win_rate": 0.75,
+    "margin": 184.5
+   },
+   {
+    "episode": 140,
+    "win_rate": 0.75,
+    "margin": 199.5
+   },
+   {
+    "episode": 160,
+    "win_rate": 0.75,
+    "margin": 184.5
+   },
+   {
+    "episode": 180,
+    "win_rate": 0.75,
+    "margin": 91.25
+   },
+   {
+    "episode": 200,
+    "win_rate": 1,
+    "margin": 124.25
+   },
+   {
+    "episode": 220,
+    "win_rate": 0.25,
+    "margin": 1.75
+   },
+   {
+    "episode": 240,
+    "win_rate": 0.75,
+    "margin": 169.0
+   }
+  ],
+  "qlearn_2": [
+   {
+    "episode": 20,
+    "win_rate": 0.5,
+    "margin": 62.25
+   },
+   {
+    "episode": 40,
+    "win_rate": 0.5,
+    "margin": 104.5
+   },
+   {
+    "episode": 60,
+    "win_rate": 0.75,
+    "margin": 238.0
+   },
+   {
+    "episode": 80,
+    "win_rate": 0.75,
+    "margin": 233.0
+   },
+   {
+    "episode": 100,
+    "win_rate": 0.5,
+    "margin": 61.25
+   },
+   {
+    "episode": 120,
+    "win_rate": 0.75,
+    "margin": 154.0
+   },
+   {
+    "episode": 140,
+    "win_rate": 0.75,
+    "margin": 154.0
+   },
+   {
+    "episode": 160,
+    "win_rate": 0.75,
+    "margin": 154.0
+   },
+   {
+    "episode": 180,
+    "win_rate": 0.75,
+    "margin": 215.25
+   },
+   {
+    "episode": 200,
+    "win_rate": 0.75,
+    "margin": 233.5
+   },
+   {
+    "episode": 220,
+    "win_rate": 0.75,
+    "margin": 169.5
+   },
+   {
+    "episode": 240,
+    "win_rate": 0.75,
+    "margin": 154.0
+   }
+  ],
+  "sa_ddqn_market_0": [
+   {
+    "episode": 20,
+    "win_rate": 0,
+    "margin": -163242.75
+   },
+   {
+    "episode": 40,
+    "win_rate": 0,
+    "margin": -163928.75
+   },
+   {
+    "episode": 60,
+    "win_rate": 0,
+    "margin": -165103.0
+   },
+   {
+    "episode": 80,
+    "win_rate": 0,
+    "margin": -163212.5
+   },
+   {
+    "episode": 100,
+    "win_rate": 0,
+    "margin": -163438.5
+   },
+   {
+    "episode": 120,
+    "win_rate": 0,
+    "margin": -165148.0
+   },
+   {
+    "episode": 140,
+    "win_rate": 0,
+    "margin": -161691.25
+   },
+   {
+    "episode": 160,
+    "win_rate": 0,
+    "margin": -159890.375
+   },
+   {
+    "episode": 180,
+    "win_rate": 0,
+    "margin": -161961.75
+   },
+   {
+    "episode": 200,
+    "win_rate": 0,
+    "margin": -163349.25
+   },
+   {
+    "episode": 220,
+    "win_rate": 0,
+    "margin": -179256.75
+   },
+   {
+    "episode": 240,
+    "win_rate": 0,
+    "margin": -165530.5
+   }
+  ],
+  "sa_ddqn_market_1": [
+   {
+    "episode": 20,
+    "win_rate": 0,
+    "margin": -159087.75
+   },
+   {
+    "episode": 40,
+    "win_rate": 0,
+    "margin": -166510.25
+   },
+   {
+    "episode": 60,
+    "win_rate": 0,
+    "margin": -166901.0
+   },
+   {
+    "episode": 80,
+    "win_rate": 0,
+    "margin": -163758.0
+   },
+   {
+    "episode": 100,
+    "win_rate": 0,
+    "margin": -168282.25
+   },
+   {
+    "episode": 120,
+    "win_rate": 0,
+    "margin": -189609.0
+   },
+   {
+    "episode": 140,
+    "win_rate": 0,
+    "margin": -170996.75
+   },
+   {
+    "episode": 160,
+    "win_rate": 0,
+    "margin": -166417.75
+   },
+   {
+    "episode": 180,
+    "win_rate": 0,
+    "margin": -184422.5
+   },
+   {
+    "episode": 200,
+    "win_rate": 0,
+    "margin": -173834.0
+   },
+   {
+    "episode": 220,
+    "win_rate": 0,
+    "margin": -155621.75
+   },
+   {
+    "episode": 240,
+    "win_rate": 0,
+    "margin": -180538.0
+   }
+  ],
+  "sa_ddqn_market_2": [
+   {
+    "episode": 20,
+    "win_rate": 0,
+    "margin": -163204.75
+   },
+   {
+    "episode": 40,
+    "win_rate": 0,
+    "margin": -163104.0
+   },
+   {
+    "episode": 60,
+    "win_rate": 0,
+    "margin": -173730.5
+   },
+   {
+    "episode": 80,
+    "win_rate": 0,
+    "margin": -166064.375
+   },
+   {
+    "episode": 100,
+    "win_rate": 0,
+    "margin": -165483.5
+   },
+   {
+    "episode": 120,
+    "win_rate": 0,
+    "margin": -161767.25
+   },
+   {
+    "episode": 140,
+    "win_rate": 0,
+    "margin": -193270.25
+   },
+   {
+    "episode": 160,
+    "win_rate": 0,
+    "margin": -187918.375
+   },
+   {
+    "episode": 180,
+    "win_rate": 0,
+    "margin": -158157.75
+   },
+   {
+    "episode": 200,
+    "win_rate": 0,
+    "margin": -172458.0
+   },
+   {
+    "episode": 220,
+    "win_rate": 0,
+    "margin": -152526.0
+   },
+   {
+    "episode": 240,
+    "win_rate": 0,
+    "margin": -159478.5
+   }
+  ],
+  "sa_ddqn_nomarket_0": [
+   {
+    "episode": 20,
+    "win_rate": 0,
+    "margin": -185942.0
+   },
+   {
+    "episode": 40,
+    "win_rate": 0,
+    "margin": -179127.75
+   },
+   {
+    "episode": 60,
+    "win_rate": 0,
+    "margin": -185558.25
+   },
+   {
+    "episode": 80,
+    "win_rate": 0,
+    "margin": -182140.25
+   },
+   {
+    "episode": 100,
+    "win_rate": 0,
+    "margin": -179410.75
+   },
+   {
+    "episode": 120,
+    "win_rate": 0,
+    "margin": -173503.25
+   },
+   {
+    "episode": 140,
+    "win_rate": 0,
+    "margin": -175641.75
+   },
+   {
+    "episode": 160,
+    "win_rate": 0,
+    "margin": -170514.375
+   },
+   {
+    "episode": 180,
+    "win_rate": 0,
+    "margin": -166232.25
+   },
+   {
+    "episode": 200,
+    "win_rate": 0,
+    "margin": -158208.25
+   },
+   {
+    "episode": 220,
+    "win_rate": 0,
+    "margin": -186518.375
+   },
+   {
+    "episode": 240,
+    "win_rate": 0,
+    "margin": -157065.5
+   }
+  ],
+  "sa_ddqn_nomarket_1": [
+   {
+    "episode": 20,
+    "win_rate": 0,
+    "margin": -165828.875
+   },
+   {
+    "episode": 40,
+    "win_rate": 0,
+    "margin": -166890.875
+   },
+   {
+    "episode": 60,
+    "win_rate": 0,
+    "margin": -182453.0
+   },
+   {
+    "episode": 80,
+    "win_rate": 0,
+    "margin": -177519.0
+   },
+   {
+    "episode": 100,
+    "win_rate": 0,
+    "margin": -173253.75
+   },
+   {
+    "episode": 120,
+    "win_rate": 0,
+    "margin": -178597.5
+   },
+   {
+    "episode": 140,
+    "win_rate": 0,
+    "margin": -176290.75
+   },
+   {
+    "episode": 160,
+    "win_rate": 0,
+    "margin": -189198.25
+   },
+   {
+    "episode": 180,
+    "win_rate": 0,
+    "margin": -163321.5
+   },
+   {
+    "episode": 200,
+    "win_rate": 0,
+    "margin": -158422.25
+   },
+   {
+    "episode": 220,
+    "win_rate": 0,
+    "margin": -165838.25
+   },
+   {
+    "episode": 240,
+    "win_rate": 0,
+    "margin": -181061.75
+   }
+  ],
+  "sa_ddqn_nomarket_2": [
+   {
+    "episode": 20,
+    "win_rate": 0,
+    "margin": -159227.5
+   },
+   {
+    "episode": 40,
+    "win_rate": 0,
+    "margin": -160875.25
+   },
+   {
+    "episode": 60,
+    "win_rate": 0,
+    "margin": -180883.0
+   },
+   {
+    "episode": 80,
+    "win_rate": 0,
+    "margin": -157697.0
+   },
+   {
+    "episode": 100,
+    "win_rate": 0,
+    "margin": -157373.0
+   },
+   {
+    "episode": 120,
+    "win_rate": 0,
+    "margin": -152517.25
+   },
+   {
+    "episode": 140,
+    "win_rate": 0,
+    "margin": -159993.5
+   },
+   {
+    "episode": 160,
+    "win_rate": 0,
+    "margin": -159785.25
+   },
+   {
+    "episode": 180,
+    "win_rate": 0,
+    "margin": -165110.75
+   },
+   {
+    "episode": 200,
+    "win_rate": 0,
+    "margin": -164707.0
+   },
+   {
+    "episode": 220,
+    "win_rate": 0,
+    "margin": -185319.25
+   },
+   {
+    "episode": 240,
+    "win_rate": 0,
+    "margin": -185526.0
+   }
+  ],
+  "sa_qlearn_0": [
+   {
+    "episode": 20,
+    "win_rate": 0,
+    "margin": -171262.25
+   },
+   {
+    "episode": 40,
+    "win_rate": 0,
+    "margin": -167006.0
+   },
+   {
+    "episode": 60,
+    "win_rate": 0,
+    "margin": -156852.25
+   },
+   {
+    "episode": 80,
+    "win_rate": 0,
+    "margin": -165819.5
+   },
+   {
+    "episode": 100,
+    "win_rate": 0,
+    "margin": -157581.25
+   },
+   {
+    "episode": 120,
+    "win_rate": 0,
+    "margin": -162698.0
+   },
+   {
+    "episode": 140,
+    "win_rate": 0,
+    "margin": -157354.25
+   },
+   {
+    "episode": 160,
+    "win_rate": 0,
+    "margin": -160859.5
+   },
+   {
+    "episode": 180,
+    "win_rate": 0,
+    "margin": -164389.75
+   },
+   {
+    "episode": 200,
+    "win_rate": 0,
+    "margin": -157794.5
+   },
+   {
+    "episode": 220,
+    "win_rate": 0,
+    "margin": -166742.25
+   },
+   {
+    "episode": 240,
+    "win_rate": 0,
+    "margin": -159323.5
+   }
+  ],
+  "sa_qlearn_1": [
+   {
+    "episode": 20,
+    "win_rate": 0,
+    "margin": -171396.0
+   },
+   {
+    "episode": 40,
+    "win_rate": 0,
+    "margin": -166183.25
+   },
+   {
+    "episode": 60,
+    "win_rate": 0,
+    "margin": -170938.5
+   },
+   {
+    "episode": 80,
+    "win_rate": 0,
+    "margin": -169675.75
+   },
+   {
+    "episode": 100,
+    "win_rate": 0,
+    "margin": -167847.75
+   },
+   {
+    "episode": 120,
+    "win_rate": 0,
+    "margin": -169306.5
+   },
+   {
+    "episode": 140,
+    "win_rate": 0,
+    "margin": -164251.5
+   },
+   {
+    "episode": 160,
+    "win_rate": 0,
+    "margin": -165172.25
+   },
+   {
+    "episode": 180,
+    "win_rate": 0,
+    "margin": -161723.0
+   },
+   {
+    "episode": 200,
+    "win_rate": 0,
+    "margin": -163141.0
+   },
+   {
+    "episode": 220,
+    "win_rate": 0,
+    "margin": -173965.25
+   },
+   {
+    "episode": 240,
+    "win_rate": 0,
+    "margin": -160027.75
+   }
+  ],
+  "sa_qlearn_2": [
+   {
+    "episode": 20,
+    "win_rate": 0,
+    "margin": -172244.5
+   },
+   {
+    "episode": 40,
+    "win_rate": 0,
+    "margin": -158851.25
+   },
+   {
+    "episode": 60,
+    "win_rate": 0,
+    "margin": -164549.875
+   },
+   {
+    "episode": 80,
+    "win_rate": 0,
+    "margin": -162096.5
+   },
+   {
+    "episode": 100,
+    "win_rate": 0,
+    "margin": -166992.5
+   },
+   {
+    "episode": 120,
+    "win_rate": 0,
+    "margin": -166506.0
+   },
+   {
+    "episode": 140,
+    "win_rate": 0,
+    "margin": -157944.5
+   },
+   {
+    "episode": 160,
+    "win_rate": 0,
+    "margin": -170069.0
+   },
+   {
+    "episode": 180,
+    "win_rate": 0,
+    "margin": -171240.5
+   },
+   {
+    "episode": 200,
+    "win_rate": 0,
+    "margin": -174730.0
+   },
+   {
+    "episode": 220,
+    "win_rate": 0,
+    "margin": -157882.625
+   },
+   {
+    "episode": 240,
+    "win_rate": 0,
+    "margin": -163596.25
+   }
+  ]
+ }
+}

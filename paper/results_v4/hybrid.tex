@@ -1,0 +1,22 @@
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{lcll}
+\toprule
+Policy & W--T--L vs heuristic & Change vs heuristic [95\% CI] & Minus sell all [95\% CI]\\
+\midrule
+fixed\_1 & 13--2--1 & $+192$ $[+77, +338]$ & $-140$ $[-217, -64]$\\
+fixed\_2 & 15--0--1 & $+332$ $[+164, +504]$ & 0\\
+qlearn\_0 & 15--0--1 & $+191$ $[+73, +339]$ & $-141$ $[-240, -46]$\\
+qlearn\_1 & 13--0--3 & $+238$ $[+74, +429]$ & $-94$ $[-184, -20]$\\
+qlearn\_2 & 13--0--3 & $+264$ $[+104, +445]$ & $-67$ $[-138, -6]$\\
+ddqn\_nomarket\_0 & 11--0--5 & $+183$ $[+66, +331]$ & $-149$ $[-245, -71]$\\
+ddqn\_nomarket\_1 & 13--0--3 & $+69$ $[+17, +123]$ & $-262$ $[-443, -92]$\\
+ddqn\_nomarket\_2 & 11--0--5 & $+221$ $[+71, +384]$ & $-111$ $[-183, -42]$\\
+ddqn\_market\_0 & 11--2--3 & $+53$ $[+17, +100]$ & $-279$ $[-470, -112]$\\
+ddqn\_market\_1 & 11--2--3 & $+238$ $[+62, +426]$ & $-93$ $[-182, -22]$\\
+ddqn\_market\_2 & 11--2--3 & $+26$ $[+10, +41]$ & $-306$ $[-482, -141]$\\
+\bottomrule
+\end{tabular}
+\caption{Hybrid learners and fixed rules against the heuristic (16 games each, 8 seeds). The last column is the learner's final lead minus the sell-all rule's final lead in the same game.}
+\label{tab:hybrid}
+\end{table}
