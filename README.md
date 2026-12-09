@@ -61,6 +61,12 @@ python make_paper_tables.py       # regenerate paper/results_v4/*.tex
 
 ## Demo: watch games in Kaggle's replay viewer
 
+![Hybrid Q-learning vs the heuristic, one full game sped up](demo/media/demo_hybrid_vs_heuristic.gif)
+
+**[Full demo video (72 s, MP4)](demo/media/demo.mp4)** shows three real games: hybrid RL vs the heuristic,
+standalone RL vs the heuristic, and the heuristic vs DSM (3rd place), each followed by its result.
+`demo/make_video.py` renders it from the recorded replays (Playwright + ffmpeg).
+
 `demo/record_replay.py` plays one game between any two agents (`team`, `hybrid_ql`, `hybrid_ddqn`,
 `sell_all`, `standalone_ddqn`, `dsm`, `farmcore`). It saves the game as a Kaggle-format replay inside Kaggle's own
 Kaggriculture visualizer, taken from `kaggle-environments` 1.32.7 (`envs/kaggriculture/visualizer/default/dist/index.html`).
