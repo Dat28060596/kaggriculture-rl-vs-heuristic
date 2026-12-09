@@ -11,3 +11,4 @@ runs/stage_*/*.job
 *.blg
 *.synctex.gz
 paper/main.pdf
+demo/out/

@@ -59,5 +59,19 @@ python analyze_v4.py families     # recompute pooled CIs from runs/
 python make_paper_tables.py       # regenerate paper/results_v4/*.tex
 ```
 
+## Demo: watch games in Kaggle's replay viewer
+
+`demo/record_replay.py` plays one game between any two agents (`team`, `hybrid_ql`, `hybrid_ddqn`,
+`sell_all`, `standalone_ddqn`, `dsm`, `farmcore`). It saves the game as a Kaggle-format replay inside Kaggle's own
+Kaggriculture visualizer, taken from `kaggle-environments` 1.32.7 (`envs/kaggriculture/visualizer/default/dist/index.html`).
+`demo/make_index.py` builds a start page with the results.
+
+```bash
+python demo/record_replay.py --a hybrid_ql --b team --seed 1891325777 \
+    --visualizer <path-to>/index.html --out demo/out/hybrid_ql_vs_team.html > demo/out/hybrid_ql_vs_team.log
+python demo/make_index.py
+python -m http.server 8765 --directory demo/out
+```
+
 Seeds: the development and test seed lists are hard-coded in `route_sweep.py`. The test seeds
 were never used for training or selection.
